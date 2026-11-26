@@ -1,0 +1,288 @@
+{
+  "title": "PROJECT V.E.D.A.S.",
+  "subtitle": "Virtual Exam Diagnostic & Adaptive System",
+  "status": "IN PROGRESS",
+  "portrait": true,
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "STATUS",
+      "WORK IN PROGRESS"
+    ],
+    [
+      "PLATFORM",
+      "ANDROID (API 21+)"
+    ],
+    [
+      "STACK",
+      "FLUTTER // DART"
+    ],
+    [
+      "STORAGE",
+      "SQLITE // LOCAL ONLY"
+    ],
+    [
+      "LANGUAGES",
+      "TAMIL // HINDI // ENGLISH"
+    ],
+    [
+      "DESIGNED FOR",
+      "2 GB RAM ANDROID DEVICES"
+    ],
+    [
+      "DATA",
+      "NO ACCOUNTS // NO CLOUD"
+    ]
+  ],
+  "description": "An offline-first exam preparation app for students in smaller cities preparing for competitive government exams. Instead of a static question bank, it adapts to how each student actually performs. I designed the system and directed AI to implement it. Still in development.",
+  "versions": [],
+  "index": [
+    {
+      "h": "PROJECT V.E.D.A.S.",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        },
+        {
+          "t": "WHY IT EXISTS",
+          "p": "why"
+        },
+        {
+          "t": "HOW IT WORKS",
+          "p": "how"
+        },
+        {
+          "t": "ARCHITECTURE",
+          "p": "architecture"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        },
+        {
+          "t": "RECORDINGS",
+          "p": "media",
+          "k": "recordings"
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "why": {
+      "kind": "prose",
+      "paras": [
+        "V.E.D.A.S. aims to make preparation for competitive government exams (IBPS, SSC and state-level exams) accessible to students in Tier 2 and Tier 3 cities. It works fully offline and is designed for low-end Android phones.",
+        "A typical test platform delivers a static question bank. V.E.D.A.S. works more like a training system: it estimates what each student can do, where they are weak and how fast they work, then shapes each session around that.",
+        "> No server, no login, no data harvesting."
+      ]
+    },
+    "how": {
+      "kind": "points",
+      "items": [
+        [
+          "ADAPTIVE ENGINE",
+          "Tracks each student's ability and pace per topic using Item Response Theory, and adjusts question difficulty and branching during a session."
+        ],
+        [
+          "SPEED VS ACCURACY",
+          "Measures how fast a student answers separately from how accurately, so slow-but-correct and fast-but-careless are trained differently."
+        ],
+        [
+          "SPACED REPETITION",
+          "Schedules reviews with the SM-2 algorithm, so material comes back just as it is about to be forgotten."
+        ],
+        [
+          "EXAM-STYLE MOCK TESTS",
+          "Mock tests follow the layout and navigation of national computer-based exams, to reduce test-day anxiety."
+        ],
+        [
+          "MOTIVATION LAYER",
+          "Streaks, XP and rewards, with a calm Focus mode kept separate from the Hub, to keep students going without burning out."
+        ],
+        [
+          "OFFLINE AND PRIVATE",
+          "Local SQLite storage, an anonymous ID and manual JSON backup and export. No phone number, trackers or cloud login."
+        ],
+        [
+          "THREE LANGUAGES",
+          "Tamil, Hindi and English, with fonts bundled in the app so nothing needs the network."
+        ]
+      ],
+      "foot": "Targets: Android 5.0+ (API 21), a footprint under 30 MB, and phones with 2 GB of RAM."
+    },
+    "architecture": {
+      "kind": "tree",
+      "intro": "Flutter project with 107 Dart files in feature-first layers. The adaptive engine (diagnostics, drilling, analytics, gamification, mock-test scoring) is kept separate from the local data layer and from the UI features. Only folder names and file counts are shown.",
+      "tree": [
+        {
+          "d": "lib",
+          "n": 107,
+          "c": [
+            {
+              "d": "core",
+              "n": 13,
+              "c": [
+                {
+                  "d": "constants",
+                  "n": 3
+                },
+                {
+                  "d": "providers",
+                  "n": 3
+                },
+                {
+                  "d": "themes",
+                  "n": 4
+                },
+                {
+                  "d": "utils",
+                  "n": 3
+                }
+              ]
+            },
+            {
+              "d": "data",
+              "n": 17,
+              "c": [
+                {
+                  "d": "local",
+                  "n": 9,
+                  "c": [
+                    {
+                      "d": "database",
+                      "n": 6,
+                      "c": [
+                        {
+                          "d": "dao",
+                          "n": 5
+                        }
+                      ]
+                    },
+                    {
+                      "d": "preferences",
+                      "n": 1
+                    }
+                  ]
+                },
+                {
+                  "d": "models",
+                  "n": 4
+                },
+                {
+                  "d": "repositories",
+                  "n": 4
+                }
+              ]
+            },
+            {
+              "d": "engine",
+              "n": 19,
+              "c": [
+                {
+                  "d": "analytics",
+                  "n": 4
+                },
+                {
+                  "d": "diagnostic",
+                  "n": 3
+                },
+                {
+                  "d": "drill",
+                  "n": 5
+                },
+                {
+                  "d": "gamification",
+                  "n": 4
+                },
+                {
+                  "d": "mock",
+                  "n": 3
+                }
+              ]
+            },
+            {
+              "d": "features",
+              "n": 48,
+              "c": [
+                {
+                  "d": "achievements",
+                  "n": 2
+                },
+                {
+                  "d": "analytics",
+                  "n": 7
+                },
+                {
+                  "d": "drill",
+                  "n": 8
+                },
+                {
+                  "d": "hub",
+                  "n": 10
+                },
+                {
+                  "d": "mock_test",
+                  "n": 7
+                },
+                {
+                  "d": "onboarding",
+                  "n": 9
+                },
+                {
+                  "d": "profile",
+                  "n": 3
+                },
+                {
+                  "d": "weakness",
+                  "n": 2
+                }
+              ]
+            },
+            {
+              "d": "shared",
+              "n": 8
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "media": [
+    {
+      "label": "HUB",
+      "src": "media/images/project_vedas/v1.webp"
+    },
+    {
+      "label": "DIAGNOSTIC",
+      "src": "media/images/project_vedas/v2.webp"
+    },
+    {
+      "label": "DRILL SESSION",
+      "src": "media/images/project_vedas/v3.webp"
+    },
+    {
+      "label": "ANSWER REVIEW",
+      "src": "media/images/project_vedas/v4.webp"
+    },
+    {
+      "label": "PROFILE",
+      "src": "media/images/project_vedas/v5.webp"
+    }
+  ],
+  "recordings": [
+    {
+      "label": "RECORDING 1",
+      "src": ""
+    }
+  ]
+}

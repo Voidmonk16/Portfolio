@@ -1,0 +1,75 @@
+{
+  "title": "ABOUT ME",
+  "headline": "I build ideas into reality.",
+  "facts": [
+    ["TITLE", "INDEPENDENT SOFTWARE DEVELOPER"],
+    ["BASE", "TIRUNELVELI, TAMIL NADU, INDIA"],
+    ["TIMEZONE", "IST (UTC+5:30)"],
+    ["LANGUAGES", "TAMIL (NATIVE) // ENGLISH (PROFESSIONAL WORKING) // HINDI (BASIC WORKING)"],
+    ["APPROACH", "AI-ASSISTED, DESIGN-LED"]
+  ],
+  "sections": [
+    {
+      "key": "intro",
+      "title": "ABOUT ME",
+      "paras": [
+        "I'm an indie developer who started with a love for games and a curiosity about what I could create myself. Instead of following a traditional development path, I learned by building exploring ideas, experimenting with unfamiliar technologies, and working through the challenges of turning ambitious concepts into functioning products.",
+        "Over time, I've developed a structured, AI-assisted approach to software development. I use AI to help implement code, but the process goes beyond generating it: research, architecture, planning, verification, testing, and refinement are what turn an idea into something usable."
+      ]
+    },
+    {
+      "key": "work",
+      "title": "HOW I WORK",
+      "paras": [
+        "> Every project starts with a question: How can I make this idea work, and what's the best way to build it?",
+        "I research the problem, evaluate technologies and alternatives, define the product's structure, and break the work into manageable, testable parts. As development progresses, I verify the output, investigate issues, run audits, and refine the product until it meets the goals I've set.",
+        "I believe AI can make ambitious development more accessible, but using it effectively requires more than prompts. It requires clear thinking, deliberate decisions, and a willingness to question the results rather than accept them blindly."
+      ]
+    },
+    {
+      "key": "drive",
+      "title": "WHAT DRIVES ME",
+      "paras": [
+        "The part I enjoy most happens before the first line of code: brainstorming unusual ideas, researching what it would take to make them real, and finding ways to approach problems differently.",
+        "I like experimenting with unfamiliar technologies and learning through the process of building something meaningful. Whether it's a game, an application, or a tool that solves a real world problem, I'm interested in the space between what if? and why not build it?"
+      ]
+    },
+    {
+      "key": "beyond",
+      "title": "BEYOND THE SCREEN",
+      "paras": [
+        "Games have always been a big part of my life. Reaching top global rankings in games like Call of Duty: Mobile and Honor of Kings has given me another perspective on game design, not just as a developer, but as a player who understands the experience from the other side.",
+        "Outside development, I enjoy exploring topics about space and science, drawing when time allows, and writing stories for games I hope to create in the future."
+      ]
+    },
+    {
+      "key": "next",
+      "title": "WHAT'S NEXT?",
+      "paras": [
+        "I'm looking forward to collaborating with other developers, learning from experienced teams, and gaining the practical experience that comes from building alongside others.",
+        "I'll continue developing my own projects along the way, with a longer-term ambition to explore hardware technologies that can make everyday life better.",
+        "For now, I'm focused on building useful things, improving my craft, and finding opportunities where curiosity, experimentation, and practical problem-solving can make a difference."
+      ]
+    }
+  ],
+ 
+  "background": {
+    "experience": [
+      {
+        "role": "Customer Service Executive",
+        "org": "GENCUE Technologies and Services",
+        "dates": "SEP 2024 - DEC 2024",
+        "note": "Customer support for U.S. healthcare professionals."
+      }
+    ],
+    "education": [
+      { "title": "Higher Secondary Education", "note": "Score: 504 / 600" },
+      { "title": "B.Sc. Computer Science", "note": "Discontinued before completion of the 1st semester." }
+    ]
+  },
+  "links": [
+    { "label": "GITHUB", "href": "https://github.com/Voidmonk16" },
+    { "label": "GOOGLE PLAY", "href": "https://play.google.com/store/apps/dev?id=7800836972033062160" },
+    { "label": "DEVPOST", "href": "https://devpost.com/vymoirstudio" }
+  ]
+}

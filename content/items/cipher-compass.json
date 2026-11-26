@@ -1,0 +1,456 @@
+{
+  "title": "CIPHER COMPASS",
+  "subtitle": "AES-256-GCM vault hidden inside a compass app",
+  "status": "LIVE",
+  "portrait": true,
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "PLATFORM",
+      "ANDROID // GOOGLE PLAY"
+    ],
+    [
+      "STACK",
+      "FLUTTER // DART"
+    ],
+    [
+      "DOWNLOADS",
+      "100+"
+    ],
+    [
+      "VERSION",
+      "1.1.1 (CODE 8)"
+    ],
+    [
+      "CRYPTO",
+      "AES-256-GCM // [#8]"
+    ],
+    [
+      "ENTRY",
+      "BEARING + GESTURE + PIN OR FINGERPRINT"
+    ],
+    [
+      "AUDITS",
+      "6 AI RED TEAM AUDITS // ALL KNOWN RESOLVED"
+    ]
+  ],
+  "description": "An encrypted file vault disguised as a working compass, listed on the home screen as \"Compass+\". No internet, no cloud, no accounts. Entry is a three-step sequence: a secret bearing, a gesture and a PIN or fingerprint. Files are encrypted on the device; key handling is [#16].",
+  "versions": [
+    {
+      "v": "VERSION 1.1.1",
+      "note": "Billing Update. Aug 25, 2026.",
+      "status": "LIVE"
+    },
+    {
+      "v": "VERSION 1.1.0",
+      "note": "Ghost Protocol Update. May 30, 2026.",
+      "status": "SUPERSEDED"
+    },
+    {
+      "v": "VERSION 1.0.5",
+      "note": "Public Launch. Apr 1, 2026.",
+      "status": "SUPERSEDED"
+    }
+  ],
+  "index": [
+    {
+      "h": "CIPHER COMPASS",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        },
+        {
+          "t": "ARCHITECTURE",
+          "p": "architecture"
+        },
+        {
+          "t": "RELEASES",
+          "p": "releases"
+        }
+      ]
+    },
+    {
+      "h": "SECURITY",
+      "i": [
+        {
+          "t": "ENCRYPTION",
+          "p": "encryption"
+        },
+        {
+          "t": "ENTRY METHOD",
+          "p": "entry"
+        },
+        {
+          "t": "AUDITS",
+          "p": "audits"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        },
+        {
+          "t": "RECORDINGS",
+          "p": "media",
+          "k": "recordings"
+        }
+      ]
+    },
+    {
+      "h": "LINKS",
+      "i": [
+        {
+          "t": "GOOGLE PLAY",
+          "p": "link",
+          "href": "https://play.google.com/store/apps/details?id=com.vymoir.ciphercompass"
+        },
+        {
+          "t": "LANDING PAGE",
+          "p": "link",
+          "href": "https://voidmonk16.github.io/Portfolio/cipher-compass.html"
+        },
+        {
+          "t": "PRIVACY POLICY",
+          "p": "link",
+          "href": "https://voidmonk16.github.io/"
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "architecture": {
+      "kind": "tree",
+      "ext": ".dart",
+      "intro": "Feature-first Flutter project, 57 source files in three layers: core (shared services and UI), features (decoy, onboarding, vault) and utils.",
+      "tree": [
+        "main",
+        {
+          "d": "core",
+          "c": [
+            {
+              "d": "access_manager",
+              "c": [
+                {
+                  "b": 9
+                },
+                {
+                  "b": 13
+                }
+              ]
+            },
+            {
+              "d": "common_widgets",
+              "c": [
+                "app_bar_with_back",
+                "confirmation_dialog",
+                "custom_text_input",
+                "encryption_loading_overlay",
+                "gradient_background",
+                "loading_indicator",
+                "vault_button"
+              ]
+            },
+            {
+              "d": "data_store",
+              "c": [
+                "local_settings_service"
+              ]
+            },
+            {
+              "d": "premium",
+              "c": [
+                "premium_service"
+              ]
+            },
+            {
+              "d": "security",
+              "c": [
+                {
+                  "b": 10
+                },
+                {
+                  "b": 7
+                },
+                {
+                  "b": 12
+                },
+                {
+                  "b": 8
+                },
+                {
+                  "b": 11
+                },
+                {
+                  "b": 9
+                },
+                {
+                  "b": 10
+                },
+                {
+                  "b": 12
+                },
+                {
+                  "b": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "d": "features",
+          "c": [
+            {
+              "d": "compass_decoy",
+              "c": [
+                {
+                  "d": "screens",
+                  "c": [
+                    "compass_screen",
+                    "premium_compass_ui",
+                    "neural_background",
+                    {
+                      "b": 12
+                    }
+                  ]
+                },
+                {
+                  "d": "sensors",
+                  "c": [
+                    {
+                      "b": 10
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "d": "onboarding",
+              "c": [
+                {
+                  "d": "screens",
+                  "c": [
+                    "intro_screen",
+                    "legal_consent_screen",
+                    "authentication_setup_screen",
+                    "calibration_screen",
+                    "onboarding_screen_sequence",
+                    "onboarding_complete_screen",
+                    {
+                      "b": 9
+                    },
+                    {
+                      "b": 12
+                    },
+                    {
+                      "b": 10
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "d": "vault",
+              "c": [
+                {
+                  "d": "screens",
+                  "c": [
+                    "vault_home_screen",
+                    "vault_settings_screen",
+                    "file_detail_screen",
+                    "premium_upgrade_screen",
+                    "ui_switcher_screen",
+                    {
+                      "b": 11
+                    }
+                  ]
+                },
+                {
+                  "d": "services",
+                  "c": [
+                    "file_management_service",
+                    {
+                      "b": 10
+                    },
+                    {
+                      "b": 12
+                    },
+                    {
+                      "b": 8
+                    }
+                  ]
+                },
+                {
+                  "d": "viewers",
+                  "c": [
+                    "secure_audio_viewer",
+                    "secure_image_viewer",
+                    "secure_pdf_viewer",
+                    "secure_text_viewer",
+                    "secure_video_viewer",
+                    "secure_screen_shield",
+                    "secure_viewer_orchestrator"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "d": "utils",
+          "c": [
+            "angular_math",
+            "biometric_helper",
+            "media_store_helper",
+            "app_lock_deferral",
+            {
+              "b": 13
+            }
+          ]
+        }
+      ]
+    },
+    "releases": {
+      "kind": "releases",
+      "items": [
+        {
+          "v": "1.1.1 (CODE 8)",
+          "title": "Billing Update",
+          "date": "AUG 25, 2026",
+          "status": "LIVE"
+        },
+        {
+          "v": "1.1.0",
+          "title": "Ghost Protocol Update",
+          "date": "MAY 30, 2026",
+          "status": "SUPERSEDED",
+          "notes": [
+            "Ghost Protocol: premium stealth compass decoy UI",
+            "UI Switcher: toggle decoy screens from home",
+            "New gesture: free unlock gesture for all users",
+            "Smart Sorting: files by Images, Videos, Audio and Docs",
+            "Favourites: star files, access instantly from home"
+          ]
+        },
+        {
+          "v": "1.0.5",
+          "title": "Public Launch",
+          "date": "APR 1, 2026",
+          "status": "SUPERSEDED"
+        }
+      ]
+    },
+    "encryption": {
+      "kind": "points",
+      "items": [
+        [
+          "AES-256-GCM",
+          "Each file is encrypted independently with authenticated encryption, so tampering is detectable."
+        ],
+        [
+          "PIN NEVER STORED",
+          "Your PIN is turned into a key with a memory-hard derivation function."
+        ],
+        [
+          "HARDWARE-BACKED KEYS",
+          "Keys are held in hardware-backed secure storage."
+        ],
+        [
+          "KEYS DO NOT LINGER",
+          "Keys are loaded when needed and cleared after use. Large files are processed in isolated execution contexts."
+        ],
+        [
+          "SECURE DELETE",
+          "Files are overwritten on delete and their keys destroyed. Video uses ephemeral containers that are destroyed."
+        ],
+        [
+          "PROGRESSIVE LOCKOUT",
+          "Repeated wrong attempts trigger longer lockouts, timed against hardware time."
+        ],
+        [
+          "OFFLINE",
+          "No analytics, crash reporting, ads or accounts."
+        ],
+        [
+          "PARANOID MODE (PREMIUM)",
+          "Substantially stronger key derivation."
+        ]
+      ]
+    },
+    "entry": {
+      "kind": "steps",
+      "items": [
+        [
+          "01 // BEARING",
+          "Pick a secret compass bearing. Facing it opens a brief access window. Tolerance: [#6]."
+        ],
+        [
+          "02 // GESTURE",
+          "A gesture you choose in setup must follow within a short window. Timing: [#8]. Any interruption resets the flow."
+        ],
+        [
+          "03 // PIN OR FINGERPRINT",
+          "The final step. Repeated failures trigger progressive lockout."
+        ]
+      ],
+      "foot": "Until all three happen, it is only a working compass."
+    },
+    "audits": {
+      "kind": "prose",
+      "paras": [
+        "Cipher Compass was my first functioning application. The initial idea was not an encrypted vault, but simply an app designed to hide files in plain sight: a fully functional compass where facing a secret direction acted as the password to reveal hidden items.",
+        "When I decided to run an audit on that early build, the results were bad: it revealed serious vulnerabilities across authentication, memory handling, and data storage.",
+        "To make the app truly useful and safe, I decided to build proper security into it. I researched the best defensive standards and selected robust solutions: AES-256-GCM authenticated encryption, memory-hard Argon2id key derivation, and hardware Keystore integration with PIN-wrapped keys.",
+        "Between February 12 and March 11, 2026, the application underwent 6 AI red team audits. Each audit acted as an adversary, uncovering vulnerabilities, testing edge cases, and catching regressions across iterative rounds until all known critical and high-severity issues were fixed before public release on Google Play.",
+        "> AI wrote the code and conducted the 6 AI red team audits. The problem research, architectural decisions, cryptographic choices, and fix verification were directed by me.",
+        "# CONFIDENTIALITY & OPSEC",
+        "Specific exploit scripts, proof-of-concept attack vectors, and internal audit files remain confidential to protect the operational security of active installations and users."
+      ]
+    }
+  },
+  "media": [
+    {
+      "label": "DECOY",
+      "src": "media/images/cipher_compass/decoy_compass.webp"
+    },
+    {
+      "label": "VAULT",
+      "src": "media/images/cipher_compass/homescreen.webp"
+    },
+    {
+      "label": "UI SWITCHER",
+      "src": "media/images/cipher_compass/interface.webp"
+    },
+    {
+      "label": "ENCRYPTING",
+      "src": "media/images/cipher_compass/encrypting.webp"
+    },
+    {
+      "label": "SETTINGS",
+      "src": "media/images/cipher_compass/settings1.webp"
+    },
+    {
+      "label": "PREMIUM",
+      "src": "media/images/cipher_compass/premiumdecoy.webp"
+    },
+    {
+      "label": "SETTINGS",
+      "src": "media/images/cipher_compass/settings2.webp"
+    }
+   
+  ],
+  "recordings": [
+    {
+      "label": "RECORDING",
+      "src": "media/video/cipher_compass/sr1.webm"
+    }
+  ]
+}

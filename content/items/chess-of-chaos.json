@@ -1,0 +1,457 @@
+{
+  "title": "CHESS OF CHAOS",
+  "subtitle": "A chess variant ruled by dice and piece abilities",
+  "status": "LIVE",
+  "portrait": true,
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "PLATFORM",
+      "ANDROID // GOOGLE PLAY"
+    ],
+    [
+      "STACK",
+      "REACT // TYPESCRIPT // VITE"
+    ],
+    [
+      "PACKAGING",
+      "CAPACITOR"
+    ],
+    [
+      "3D",
+      "THREE.JS // REACT THREE FIBER"
+    ],
+    [
+      "MODES",
+      "CHAOS // CLASSIC VS AI"
+    ],
+    [
+      "SERVICES",
+      "SUPABASE // REVENUECAT // ADMOB"
+    ],
+    [
+      "STARTED",
+      "JUL 23, 2026"
+    ]
+  ],
+  "description": "A chess variant where randomness decides your opportunities and piece abilities turn them into unexpected plays. Each turn, two dice choose which piece type moves and how many moves it gets. I designed the rules and architecture myself and directed AI to implement them.",
+  "versions": [],
+  "index": [
+    {
+      "h": "CHESS OF CHAOS",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        },
+        {
+          "t": "INSPIRATION",
+          "p": "inspiration"
+        },
+        {
+          "t": "ARCHITECTURE",
+          "p": "architecture"
+        }
+      ]
+    },
+    {
+      "h": "GAMEPLAY",
+      "i": [
+        {
+          "t": "CHAOS MODE",
+          "p": "chaos"
+        },
+        {
+          "t": "PIECE ABILITIES",
+          "p": "abilities"
+        },
+        {
+          "t": "CLASSIC CHESS",
+          "p": "classic"
+        }
+      ]
+    },
+    {
+      "h": "BUILD",
+      "i": [
+        {
+          "t": "BUILDING THE GAME",
+          "p": "building"
+        },
+        {
+          "t": "HOW I USED AI",
+          "p": "ai"
+        },
+        {
+          "t": "CHALLENGES & LESSONS",
+          "p": "lessons"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        },
+        {
+          "t": "RECORDINGS",
+          "p": "media",
+          "k": "recordings"
+        }
+      ]
+    },
+    {
+      "h": "LINKS",
+      "i": [
+        {
+          "t": "GOOGLE PLAY",
+          "p": "link",
+          "href": "https://play.google.com/store/apps/details?id=com.chessofchaos.game"
+        },
+        {
+          "t": "PRIVACY POLICY",
+          "p": "link",
+          "href": "https://voidmonk16.github.io/chess-of-chaos/"
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "inspiration": {
+      "kind": "prose",
+      "paras": [
+        "Chess is a game built around prediction: you think about what your opponent might do and try to stay several moves ahead. I liked that part, and I wanted to see what would happen if I deliberately ruined it.",
+        "> What if I could not always choose the piece I wanted to move?",
+        "I started with dice, inspired by games like Ludo: simple, understandable randomness. But randomness alone made games slower and more calculated, not faster and more fun.",
+        "So I gave the pieces abilities, inspired by games where every unit has its own mechanics. I had imagined that as a separate variant, then realised the two ideas worked together: randomness decides your opportunities, and abilities turn them into unexpected plays.",
+        "The original ideas also leave room for future variants: dice only, abilities only, or hybrid modes. They are intentionally not in the current release, so players can get comfortable with the core Chaos system first."
+      ]
+    },
+    "architecture": {
+      "kind": "tree",
+      "intro": "React and TypeScript project: 178 source files and 25 test files, plus 13 project documents. The Chaos engine (rules, dice, abilities, fallbacks) is kept separate from the 3D rendering layer and from Classic mode. Only folder names and file counts are shown.",
+      "tree": [
+        {
+          "d": "src",
+          "n": 178,
+          "c": [
+            {
+              "d": "account",
+              "n": 8
+            },
+            {
+              "d": "audio",
+              "n": 3
+            },
+            {
+              "d": "classic",
+              "n": 7
+            },
+            {
+              "d": "cosmetics",
+              "n": 6
+            },
+            {
+              "d": "economy",
+              "n": 5
+            },
+            {
+              "d": "engine",
+              "n": 47,
+              "c": [
+                {
+                  "d": "abilities",
+                  "n": 8
+                },
+                {
+                  "d": "ai",
+                  "n": 5
+                },
+                {
+                  "d": "board",
+                  "n": 3
+                },
+                {
+                  "d": "cannotMove",
+                  "n": 9
+                },
+                {
+                  "d": "checkOverride",
+                  "n": 1
+                },
+                {
+                  "d": "dice",
+                  "n": 3
+                },
+                {
+                  "d": "gameState",
+                  "n": 5
+                },
+                {
+                  "d": "rules",
+                  "n": 12
+                }
+              ]
+            },
+            {
+              "d": "match",
+              "n": 5
+            },
+            {
+              "d": "meta",
+              "n": 6
+            },
+            {
+              "d": "netcode",
+              "n": 4,
+              "c": [
+                {
+                  "d": "lan",
+                  "n": 1
+                },
+                {
+                  "d": "webrtc",
+                  "n": 3
+                }
+              ]
+            },
+            {
+              "d": "packs",
+              "n": 1,
+              "c": [
+                {
+                  "d": "classic",
+                  "n": 1
+                }
+              ]
+            },
+            {
+              "d": "play",
+              "n": 3
+            },
+            {
+              "d": "progression",
+              "n": 6
+            },
+            {
+              "d": "render",
+              "n": 60,
+              "c": [
+                {
+                  "d": "dice",
+                  "n": 2
+                },
+                {
+                  "d": "pieces",
+                  "n": 4
+                },
+                {
+                  "d": "scene",
+                  "n": 14
+                },
+                {
+                  "d": "ui",
+                  "n": 40
+                }
+              ]
+            },
+            {
+              "d": "server",
+              "n": 12
+            },
+            {
+              "d": "types",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "d": "tests",
+          "n": 25,
+          "c": [
+            {
+              "d": "account",
+              "n": 1
+            },
+            {
+              "d": "cosmetics",
+              "n": 1
+            },
+            {
+              "d": "engine",
+              "n": 5
+            },
+            {
+              "d": "match",
+              "n": 2
+            },
+            {
+              "d": "meta",
+              "n": 1
+            },
+            {
+              "d": "netcode",
+              "n": 2
+            },
+            {
+              "d": "play",
+              "n": 2
+            },
+            {
+              "d": "progression",
+              "n": 2
+            },
+            {
+              "d": "render",
+              "n": 1
+            },
+            {
+              "d": "server",
+              "n": 7
+            },
+            {
+              "d": "worker",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "d": "docs",
+          "n": 13
+        }
+      ]
+    },
+    "chaos": {
+      "kind": "points",
+      "items": [
+        [
+          "COIN TOSS",
+          "No automatic white first move, because first-move advantage matters even more with randomness. One player picks the coin, the other calls heads or tails. The winner moves first, and the coin picker's equipped board cosmetic is used for the match."
+        ],
+        [
+          "DIE 1 // PIECE",
+          "The first die decides which type of piece must move."
+        ],
+        [
+          "DIE 2 // MOVES",
+          "The second die decides how many moves that piece makes this turn: 1 move (50%), 2 moves (33.33%) or 3 moves (16.67%). The weighting keeps three-move turns exciting without making them common."
+        ],
+        [
+          "FALLBACK",
+          "If the chosen piece has no legal move, another eligible piece takes its place so the rolled move count is not wasted. A rook trapped in its corner can be replaced by a pawn."
+        ]
+      ],
+      "foot": "Players adapt every turn instead of executing a fixed plan."
+    },
+    "abilities": {
+      "kind": "points",
+      "items": [
+        [
+          "PAWN // DIAGONAL PROMOTION",
+          "Moves normally, but on the rank just before promotion it can move diagonally to reach the promotion rank."
+        ],
+        [
+          "ROOK // ROLL-OFF DEFENSE",
+          "When a rook is captured, a dice roll-off decides it. If the attacker wins, the rook falls. If the rook wins, the attacker is defeated. Rook-versus-rook captures and attacks by the King skip the roll-off."
+        ],
+        [
+          "BISHOP // CONVERSION",
+          "A bishop that captures within the four ranks on its own side can convert the defeated piece to its side. Once per bishop. Converted pieces lose their abilities."
+        ],
+        [
+          "KNIGHT // DOUBLE CAPTURE",
+          "Once per knight, it can defeat an extra enemy piece along its path, so a well-placed knight can remove two pieces in one turn."
+        ],
+        [
+          "QUEEN // RESURRECTION",
+          "The queen can give up her turn to resurrect a random defeated piece from her own side. She does not move that turn, so it is a trade-off."
+        ],
+        [
+          "KING // EMPEROR",
+          "The King tracks kills and checks survived. At five combined milestones, in any mix such as 3 survived checks and 2 kills, it becomes an Emperor, which can end the match. The King now has a reason to fight instead of only hiding."
+        ]
+      ],
+      "foot": "The dice create the uncertainty. The abilities turn it into opportunity."
+    },
+    "classic": {
+      "kind": "prose",
+      "paras": [
+        "Chess of Chaos also includes a traditional Classic Chess mode: player versus AI, using js-chess-engine, with Medium difficulty available.",
+        "Cosmetics unlocked in Chaos can be used in Classic too, so players who prefer standard chess still get the game's visual progression.",
+        "The two modes are intentionally separate: Classic uses familiar rules, and Chaos uses its own custom game system."
+      ]
+    },
+    "building": {
+      "kind": "prose",
+      "paras": [
+        "The idea is one of my earliest game concepts, but the current implementation started on July 23, 2026. It grew from a board-game idea into a full Android game with 3D presentation, progression, cosmetics, purchases, ads and multiple modes.",
+        "Built with React, TypeScript and Vite, and packaged for Android with Capacitor. Three.js and React Three Fiber handle the 3D, js-chess-engine powers the Classic AI, RevenueCat handles purchases, AdMob handles ads, Supabase provides backend services, and Vitest runs automated tests.",
+        "The Chaos engine is separate from Classic. I designed its rules and architecture myself: how turns work, how dice affect movement, how fallback pieces are chosen, how each ability interacts with the board, and how the King progresses to Emperor. AI helped implement those designs."
+      ]
+    },
+    "ai": {
+      "kind": "prose",
+      "paras": [
+        "AI was not asked to decide what game to build. I designed the systems first and directed the implementation.",
+        "> Design → architecture → AI implementation → testing → review → refinement → repeat",
+        "I decide what a system needs to do, break it into manageable pieces, have AI write or change the code, then test it myself. When something is wrong, I explain the problem, review the proposed fix, cross-check it and iterate until it matches the design.",
+        "I built the game entirely on free tiers of AI tools (Codex, Claude, Gemini and VS Code AI assistance). That meant planning the architecture myself, keeping the project organised, carrying context across sessions and splitting large systems into small tasks.",
+        "AI is my implementation and debugging partner. I stay responsible for the design, architecture, technical decisions, testing, code review and deciding what ships."
+      ]
+    },
+    "lessons": {
+      "kind": "prose",
+      "paras": [
+        "# CHALLENGES",
+        "Building almost everything alone. When you know how a system should behave, you test it against your own mental model, which makes it easy to miss what a new player runs into.",
+        "Early testers jumped straight into matches and were confused about why the dice picked a certain piece. A mechanic can make sense to its designer and still be hard to learn.",
+        "# WHAT I LEARNED",
+        "Creating a mechanic is much easier than creating a game around it. Dice affect movement, movement affects abilities, abilities affect balance, and balance affects the King. I had to think like a systems designer, not a collector of features.",
+        "Testing with real players shows what you cannot see yourself, because you already know the rules.",
+        "> It started as a thought experiment: what if I ruined chess? This version is only the beginning."
+      ]
+    }
+  },
+  "media": [
+    {
+      "label": "CHAOS MATCH",
+      "src": "media/images/chess_of_chaos/chaos-match.webp"
+    },
+    {
+      "label": "DICE ROLL",
+      "src": "media/images/chess_of_chaos/dice-roll.webp"
+    },
+    {
+      "label": "ABILITIES",
+      "src": "media/images/chess_of_chaos/abilities.webp"
+    },
+    {
+      "label": "CLASSIC MODE",
+      "src": "media/images/chess_of_chaos/classic-mode.webp"
+    },
+    {
+      "label": "COSMETICS",
+      "src": "media/images/chess_of_chaos/cosmetics.webp"
+    },
+    {
+      "label": "MENU",
+      "src": "media/images/chess_of_chaos/menu.webp"
+    }
+  ],
+  "recordings": [
+    {
+      "label": "RECORDING 1",
+      "src": "media/video/chess_of_chaos/recording1.webm"
+    },
+    {
+      "label": "RECORDING 2",
+      "src": "media/video/chess_of_chaos/recording2.webm"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "version": 2,
+  "intro": "Technologies and capabilities demonstrated across my projects. Select a skill to see where I used it.",
+  "categories": [
+    {
+      "key": "languages",
+      "title": "LANGUAGES",
+      "skills": [
+        {
+          "name": "Dart",
+          "proof": [
+            { "item": "cipher-compass", "note": "Flutter app with 57 source files in core, features and utils layers." },
+            { "item": "project-vedas", "note": "107 Dart files: adaptive engine, local data layer and UI features." }
+          ]
+        },
+        {
+          "name": "TypeScript",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "178 source files and 25 test files. Chaos rules engine kept separate from rendering." }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "Part of the React, Vite and Capacitor stack." }
+          ]
+        },
+        {
+          "name": "Kotlin",
+          "proof": [
+            { "item": "bms-guardian", "note": "Native Android app with no third-party BLE libraries." }
+          ]
+        },
+        {
+          "name": "C#",
+          "proof": [
+            { "item": "dioo", "note": "Unity scripting for my first game, built in under 9 hours." },
+            { "item": "bacteria-wars", "note": "2D top-down swarm shooter, about halfway." },
+            { "item": "project-square", "note": "2D platformer with a roasting UI. In progress." }
+          ]
+        },
+        {
+          "name": "HTML & CSS",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "Game UI built with React and TypeScript, rendered as HTML and CSS." }
+          ]
+        },
+        {
+          "name": "JSON",
+          "proof": [
+            { "item": "indian-bison-mount", "note": "Entity and behaviour definitions for the Bedrock add-on." }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frameworks",
+      "title": "FRAMEWORKS & PLATFORMS",
+      "skills": [
+        {
+          "name": "Flutter",
+          "proof": [
+            { "item": "cipher-compass", "note": "Encrypted vault disguised as a compass. Live on Google Play." },
+            { "item": "project-vedas", "note": "Offline exam-prep app for 2 GB RAM Android devices." }
+          ]
+        },
+        {
+          "name": "Android",
+          "proof": [
+            { "item": "cipher-compass", "note": "Published on Google Play." },
+            { "item": "chess-of-chaos", "note": "Web game packaged for Android and published on Google Play." },
+            { "item": "bms-guardian", "note": "Foreground service that survives app close and reboot." },
+            { "item": "project-vedas", "note": "Targets Android 5.0+ (API 21)." }
+          ]
+        },
+        {
+          "name": "React",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "UI and game screens." }
+          ]
+        },
+        {
+          "name": "Vite",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "Build tooling for the React and TypeScript project." }
+          ]
+        },
+        {
+          "name": "Capacitor",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "Packages the web game as an Android app." }
+          ]
+        },
+        {
+          "name": "Three.js & React Three Fiber",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "3D board, pieces and dice." }
+          ]
+        },
+        {
+          "name": "Unity",
+          "proof": [
+            { "item": "dioo", "note": "First game. No prior Unity experience." },
+            { "item": "bacteria-wars", "note": "First big Unity project. Paused." },
+            { "item": "dragonfly-vs-mosquito", "note": "Small 2D arcade game made while learning Unity." },
+            { "item": "project-square", "note": "2D platformer. In progress." }
+          ]
+        },
+        {
+          "name": "Minecraft Bedrock Add-ons",
+          "proof": [
+            { "item": "indian-bison-mount", "note": "Rideable mob. 900+ downloads on CurseForge." }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "backend",
+      "title": "BACKEND & SERVICES",
+      "skills": [
+        {
+          "name": "Cloudflare Workers",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "PvP multiplayer services." }
+          ]
+        },
+        {
+          "name": "Supabase",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "Profile and account storage." }
+          ]
+        },
+        {
+          "name": "RevenueCat",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "In-app purchases." },
+            { "item": "cipher-compass", "note": "Premium features and the 1.1.1 billing update." }
+          ]
+        },
+        {
+          "name": "AdMob",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "Ad monetization." }
+          ]
+        },
+        {
+          "name": "SQLite (local storage)",
+          "proof": [
+            { "item": "project-vedas", "note": "Local-only storage. No accounts, no cloud." }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "security",
+      "title": "SECURITY & SYSTEMS",
+      "skills": [
+        {
+          "name": "AES-256-GCM",
+          "proof": [
+            { "item": "cipher-compass", "note": "Each file encrypted independently with authenticated encryption." }
+          ]
+        },
+        {
+          "name": "Argon2id",
+          "proof": [
+            { "item": "cipher-compass", "note": "Memory-hard key derivation from the PIN." }
+          ]
+        },
+        {
+          "name": "Android Keystore",
+          "proof": [
+            { "item": "cipher-compass", "note": "Hardware-backed key storage." }
+          ]
+        },
+        {
+          "name": "BLE / GATT",
+          "proof": [
+            { "item": "bms-guardian", "note": "Passive channel lock that holds the connection open. Tested with simulated devices." }
+          ]
+        },
+        {
+          "name": "Offline-first design",
+          "proof": [
+            { "item": "cipher-compass", "note": "No internet, no cloud, no accounts." },
+            { "item": "project-vedas", "note": "Works fully offline on low-end phones." }
+          ]
+        },
+        {
+          "name": "Adaptive learning (IRT, SM-2)",
+          "proof": [
+            { "item": "project-vedas", "note": "Item Response Theory for ability tracking and SM-2 for spaced repetition." }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qa",
+      "title": "QA & RELEASE",
+      "skills": [
+        {
+          "name": "Manual testing",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "Early player testing showed where new players got confused." },
+            { "item": "cipher-compass", "note": "Six AI red team audit rounds, with fixes verified after each." }
+          ]
+        },
+        {
+          "name": "Automated testing",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "25 Vitest test files covering engine, server, netcode and more." }
+          ]
+        },
+        {
+          "name": "AI-generated code validation",
+          "proof": [
+            { "item": "chess-of-chaos", "note": "Design, AI implementation, testing, review and refinement loop." },
+            { "item": "cipher-compass", "note": "AI-found vulnerabilities fixed and re-audited." }
+          ]
+        },
+        {
+          "name": "Google Play Console & releases",
+          "proof": [
+            { "item": "cipher-compass", "note": "Three public releases: 1.0.5, 1.1.0 and 1.1.1." },
+            { "item": "chess-of-chaos", "note": "Published on Google Play." }
+          ]
+        },
+        {
+          "name": "App Store Optimization (ASO)",
+          "proof": [
+            { "item": "cipher-compass", "note": "Store listing and post-release maintenance." }
+          ]
+        },
+        {
+          "name": "Git & GitHub",
+          "proof": [
+            { "item": "bms-guardian", "note": "Open source under Apache 2.0, with limitations documented in the repository." }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "DESIGN & ASSETS",
+      "skills": [
+        {
+          "name": "Blockbench",
+          "proof": [
+            { "item": "indian-bison-mount", "note": "Original 3D model and animations." }
+          ]
+        },
+        {
+          "name": "Inkscape",
+          "proof": [
+            { "gallery": "art-gallery", "note": "Logos and icons." }
+          ]
+        },
+        {
+          "name": "Krita",
+          "proof": [
+            { "gallery": "art-gallery", "note": "2D assets and casual drawings." }
+          ]
+        }
+      ]
+    }
+  ],
+  "practices": [
+    "Technical research and problem analysis",
+    "Requirements analysis and feature planning",
+    "Architecture planning before implementation",
+    "AI-assisted development with review and validation",
+    "Technical documentation"
+  ],
+  "also": [
+    "Basic Excel",
+    "Basic Word"
+  ],
+  "disclaimer": "These are technologies demonstrated across projects, not claims of expert-level proficiency in every area."
+}

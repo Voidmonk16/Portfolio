@@ -1,0 +1,215 @@
+{
+  "help": {
+    "triggers": [],
+    "ai-triggers": [
+      "what can you do",
+      "what can i ask",
+      "what can i do here",
+      "how does this work",
+      "show commands",
+      "any commands",
+      "list commands"
+    ],
+    "terminal": [
+      "about ............ open the about folder",
+      "projects ......... open the projects folder",
+      "files ............ open the files folder",
+      "contact .......... open the contact folder",
+      "visits ........... show the visitor count",
+      "/view [id] ....... open a project page",
+      "/codename--[name]  enter a secret code"
+    ],
+    "retro-1994": [
+      "  ABOUT  PROJECTS  WIP  CONTACT  FILES   open that page",
+      "  VISITS        show the visitor counter",
+      "  /VIEW id      open a project (ciphercompass, bison, dioo)",
+      "  /CODENAME--x  enter a secret code"
+    ],
+    "ai-chat": "Oh hi! 😊 Just ask me whatever you'd ask any assistant. Try \"show me your projects\", \"what are you working on\" or \"about VoidMonk\". I can also tell you how many visits the site has had, open a project page (try /view dioo), or take a secret code if you have one."
+  },
+  "visits": {
+    "triggers": [
+      "visits",
+      "count",
+      "visitors"
+    ],
+    "ai-triggers": [
+      "how many visits",
+      "how many visitors",
+      "how many people visited",
+      "how many people have visited",
+      "visitor count",
+      "visit count"
+    ],
+    "needs": "count",
+    "else": "visits-off",
+    "terminal": [
+      "visits: {n}"
+    ],
+    "retro-1994": [
+      "*** WELCOME TO VOIDMONK'S HOME PAGE! ***",
+      "Visitors so far: {n}",
+      "Best viewed with Netscape 1.1 at 640x480."
+    ],
+    "ai-chat": "The site has had {n} visits so far, and you're one of them. Thanks for stopping by! 👋"
+  },
+  "visits-off": {
+    "terminal": [
+      "visits: unavailable"
+    ],
+    "retro-1994": [
+      "The visitor counter is out of order.",
+      "Please try again later."
+    ],
+    "ai-chat": "I can't reach the visitor counter right now. Try again in a little while?"
+  },
+  "about": {
+    "triggers": [
+      "about",
+      "dossier"
+    ],
+    "nav": "about",
+    "ai-ask": "Tell me about VoidMonk",
+    "terminal": [
+      "opening about..."
+    ],
+    "retro-1994": [
+      "Opening ABOUT page..."
+    ],
+    "ai-chat": "Sure! Here's the short version 👇",
+    "ai-triggers": [
+      "about voidmonk",
+      "who is voidmonk",
+      "tell me about yourself",
+      "about yourself"
+    ]
+  },
+  "projects": {
+    "triggers": [
+      "projects",
+      "operations"
+    ],
+    "nav": "projects",
+    "ai-ask": "What projects has VoidMonk built?",
+    "terminal": [
+      "opening projects..."
+    ],
+    "retro-1994": [
+      "Opening PROJECTS page..."
+    ],
+    "ai-chat": "Of course! Here's what VoidMonk has built 👇",
+    "ai-triggers": [
+      "show me your projects",
+      "show me the projects",
+      "show me his projects",
+      "what have you built",
+      "what has voidmonk built",
+      "list your projects",
+      "your projects",
+      "his projects",
+      "show projects",
+      "list projects"
+    ]
+  },
+  "wip": {
+    "triggers": [
+      "wip"
+    ],
+    "ai-triggers": [
+      "what are you working on",
+      "what is he working on",
+      "work in progress",
+      "show wip",
+      "in progress",
+      "what are you building"
+    ],
+    "nav": "wip",
+    "ai-ask": "What is VoidMonk working on?",
+    "retro-1994": [
+      "Opening WIP page..."
+    ],
+    "ai-chat": "Not abandoned, just cooking 🍳 Here's what's in progress 👇"
+  },
+  "contact": {
+    "triggers": [
+      "contact",
+      "comms"
+    ],
+    "nav": "contact",
+    "ai-ask": "How can I contact VoidMonk?",
+    "terminal": [
+      "opening contact..."
+    ],
+    "retro-1994": [
+      "Opening CONTACT page..."
+    ],
+    "ai-chat": "Happy to help you get in touch 📬"
+  },
+  "files": {
+    "triggers": [
+      "files"
+    ],
+    "nav": "files",
+    "terminal": [
+      "opening files..."
+    ],
+    "retro-1994": [
+      "Opening File Manager..."
+    ],
+    "ai-chat": "The files folder lives in the terminal interface. Type /theme terminal and I'll take you there."
+  },
+  "codename": {
+    "terminal": [
+      "{msg}"
+    ],
+    "retro-1994": [
+      "*** SECRET PAGE UNLOCKED ***",
+      "{msg}"
+    ],
+    "ai-chat": "Ooh, a secret code! 🤫 {msg}"
+  },
+  "codename-unknown": {
+    "terminal": [
+      "codename not found: {code}"
+    ],
+    "retro-1994": [
+      "Bad command or file name"
+    ],
+    "ai-chat": "Hmm, I don't recognise that code, but nice try! 😄"
+  },
+  "view": {
+    "terminal": [
+      "opening {id}..."
+    ],
+    "retro-1994": [
+      "Opening {id}..."
+    ],
+    "ai-chat": "Opening {id} in a new tab for you 👍"
+  },
+  "view-usage": {
+    "terminal": [
+      "usage: /view [ciphercompass|bison|dioo]"
+    ],
+    "retro-1994": [
+      "Required parameter missing",
+      "Usage: /VIEW id  (ciphercompass, bison, dioo)"
+    ],
+    "ai-chat": "Tell me which one, like /view dioo. I know ciphercompass, bison and dioo."
+  },
+  "view-missing": {
+    "terminal": [
+      "not found: {id}  (try ciphercompass, bison, dioo)"
+    ],
+    "retro-1994": [
+      "File not found - {id}"
+    ],
+    "ai-chat": "I don't know a project called {id}. Try ciphercompass, bison or dioo."
+  },
+  "view-links": {
+    "ciphercompass": "cipher-compass.html",
+    "cipher": "cipher-compass.html",
+    "cc": "cipher-compass.html",
+    "bison": "https://www.curseforge.com/minecraft-bedrock/addons/indian-bison-mount",
+    "dioo": "https://vymoir.itch.io/dioo"
+  }
+}

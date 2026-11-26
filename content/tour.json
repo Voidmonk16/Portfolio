@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "pace": {
+    "base": 1800,
+    "perWord": 330,
+    "min": 2500,
+    "max": 8000
+  },
+  "ui": {
+    "caption": "lower",
+    "highlight": "cursor"
+  },
+  "end": "Thanks for visiting my portfolio. I built it to let the work speak for itself. The Guided Tour button is here whenever you'd like to see it again.",
+  "macros": {
+    "closeAll": [
+      {
+        "click": ".tm-pv .tm-pv-back",
+        "if": ".tm-pv",
+        "ring": false,
+        "after": 450
+      },
+      {
+        "click": ".tm-ab .tm-ab-close",
+        "if": ".tm-ab",
+        "ring": false,
+        "after": 450
+      },
+      {
+        "click": ".tm-fw-top .tm-fw-close",
+        "if": ".tm-fw",
+        "ring": false,
+        "after": 450
+      }
+    ],
+    "openAbout": [
+      {
+        "click": ".tm-pv .tm-pv-back",
+        "if": ".tm-pv",
+        "ring": false,
+        "after": 450
+      },
+      {
+        "click": ".tm-folder[data-k='nf-about']",
+        "unless": ".tm-fw"
+      },
+      {
+        "click": ".tm-fw-leaf[data-k='nf-about']",
+        "if": ".tm-fw",
+        "unless": ".tm-ab",
+        "ring": false
+      },
+      {
+        "dbl": ".tm-fw-item",
+        "text": "dossier",
+        "unless": ".tm-ab",
+        "req": true
+      },
+      {
+        "waitFor": ".tm-ab .tm-ab-sec",
+        "timeout": 5000
+      }
+    ],
+    "openProject": [
+      {
+        "click": ".tm-ab .tm-ab-close",
+        "if": ".tm-ab",
+        "ring": false,
+        "after": 450
+      },
+      {
+        "click": ".tm-pv .tm-pv-back",
+        "if": ".tm-pv",
+        "unlessText": [
+          ".tm-pv-h1",
+          "{title}"
+        ],
+        "ring": false,
+        "after": 450
+      },
+      {
+        "click": ".tm-folder[data-k='nf-projects']",
+        "unless": ".tm-fw"
+      },
+      {
+        "click": ".tm-fw-leaf[data-k='nf-projects']",
+        "if": ".tm-fw",
+        "unless": ".tm-fw-leaf[data-k='nf-projects'].tm-fw-on"
+      },
+      {
+        "dbl": ".tm-fw-item",
+        "text": "{name}",
+        "unless": ".tm-pv",
+        "req": true
+      },
+      {
+        "waitFor": ".tm-pv .tm-pv-ix",
+        "timeout": 5000
+      }
+    ],
+    "skill": [
+      {
+        "macro": "openAbout"
+      },
+      {
+        "click": ".tm-ab-navb[data-k='skills']",
+        "unless": ".tm-ab-chip[aria-pressed='true']",
+        "ring": false,
+        "after": 700
+      },
+      {
+        "click": ".tm-ab-chip[data-c]",
+        "text": "{skill}",
+        "exact": true,
+        "req": true,
+        "after": 300
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "id": "start",
+      "title": "Start",
+      "steps": [
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "closeAll"
+            }
+          ],
+          "say": "Hi, I'm VoidMonk (Muthu Vignesh). Here's a quick look at what matters most. Feel free to revisit anything, or stop whenever you like."
+        },
+        {
+          "theme": "terminal",
+          "sayFirst": true,
+          "do": [
+            {
+              "list": 4500
+            }
+          ],
+          "say": "These are the checkpoints we'll visit. You can pause, replay or continue at any time.",
+          "dwell": 600
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "title": "About",
+      "steps": [
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "openAbout"
+            },
+            {
+              "wait": 1200
+            },
+            {
+              "scroll": ".tm-ab-main",
+              "to": ".tm-ab-sec[data-k='skills']",
+              "pad": 20,
+              "top": true,
+              "duration": 22000
+            }
+          ],
+          "dwell": 800,
+          "intro": "Here's the About page. Pause anytime to take a deeper look.",
+          "introFor": 6000
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "steps": [
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "openAbout"
+            },
+            {
+              "scroll": ".tm-ab-main",
+              "to": ".tm-ab-sec[data-k='skills']",
+              "pad": 20,
+              "duration": 0,
+              "fresh": true
+            },
+            {
+              "sweep": ".tm-ab-chip[data-c]",
+              "each": 300,
+              "open": 450,
+              "count": 35,
+              "stops": [
+                {
+                  "text": "Flutter",
+                  "hold": 2400
+                },
+                {
+                  "text": "Android",
+                  "hold": 2400
+                },
+                {
+                  "text": "AES-256-GCM",
+                  "hold": 2400
+                },
+                {
+                  "text": "AI-generated code validation",
+                  "hold": 2400
+                },
+                {
+                  "text": "Google Play Console & releases",
+                  "hold": 2400
+                }
+              ]
+            }
+          ],
+          "dwell": 6000,
+          "intro": "A quick pass through every skill. Each one opens the work behind it.",
+          "introFor": 5000,
+          "say": "Every skill shown was used in a real project. They show experience, not a claim of expert proficiency."
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "title": "Background",
+      "steps": [
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "click": ".tm-ab-x[data-a='pclose']",
+              "if": ".tm-ab-panel:not([hidden])",
+              "ring": false,
+              "after": 350
+            },
+            {
+              "macro": "openAbout"
+            },
+            {
+              "scroll": ".tm-ab-main",
+              "to": ".tm-ab-sec[data-k='background']",
+              "pad": 20,
+              "duration": 1400
+            },
+            {
+              "scroll": ".tm-ab-main",
+              "to": "end",
+              "duration": 8000
+            },
+            {
+              "ring": ".tm-ab-link",
+              "text": "GITHUB",
+              "pause": 500
+            },
+            {
+              "ring": ".tm-ab-link",
+              "text": "GOOGLE PLAY",
+              "pause": 500
+            }
+          ],
+          "dwell": 1500
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "steps": [
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "openProject",
+              "name": "cipher-compass",
+              "title": "Cipher Compass"
+            },
+            {
+              "click": ".tm-pv-ix",
+              "text": "OVERVIEW",
+              "after": 400,
+              "exact": true
+            },
+            {
+              "scroll": ".tm-pv-det .tm-pv-scroll, .tm-pv",
+              "delay": 1200,
+              "duration": 5000,
+              "maxSpeed": 95
+            }
+          ],
+          "dwell": 1200,
+          "sayFirst": true,
+          "say": "This is the project view, with the overview, architecture and more, plus project links you can check and verify."
+        },
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "openProject",
+              "name": "cipher-compass",
+              "title": "Cipher Compass"
+            },
+            {
+              "click": ".tm-pv-ix",
+              "text": "ENCRYPTION",
+              "after": 400,
+              "req": true
+            },
+            {
+              "scroll": ".tm-pv-page .tm-pv-scroll, .tm-pv",
+              "delay": 1500,
+              "duration": 5000,
+              "maxSpeed": 95
+            }
+          ],
+          "dwell": 1200
+        },
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "openProject",
+              "name": "cipher-compass",
+              "title": "Cipher Compass"
+            },
+            {
+              "click": ".tm-pv-ix",
+              "text": "AUDITS",
+              "after": 400,
+              "req": true
+            },
+            {
+              "scroll": ".tm-pv-page .tm-pv-scroll, .tm-pv",
+              "delay": 1500,
+              "duration": 5000,
+              "maxSpeed": 95
+            }
+          ],
+          "dwell": 1200
+        },
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "openProject",
+              "name": "chess-of-chaos",
+              "title": "Chess of Chaos"
+            },
+            {
+              "click": ".tm-pv-ix",
+              "text": "OVERVIEW",
+              "after": 400,
+              "exact": true
+            },
+            {
+              "scroll": ".tm-pv-det .tm-pv-scroll, .tm-pv",
+              "delay": 1200,
+              "duration": 5000,
+              "maxSpeed": 95
+            }
+          ],
+          "dwell": 1200
+        },
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "openProject",
+              "name": "chess-of-chaos",
+              "title": "Chess of Chaos"
+            },
+            {
+              "click": ".tm-pv-ix",
+              "text": "HOW I USED AI",
+              "after": 400,
+              "req": true
+            },
+            {
+              "scroll": ".tm-pv-page .tm-pv-scroll, .tm-pv",
+              "delay": 1500,
+              "duration": 5000,
+              "maxSpeed": 95
+            }
+          ],
+          "dwell": 1200
+        },
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "openProject",
+              "name": "chess-of-chaos",
+              "title": "Chess of Chaos"
+            },
+            {
+              "click": ".tm-pv-ix",
+              "text": "CHALLENGES",
+              "after": 400,
+              "req": true
+            },
+            {
+              "scroll": ".tm-pv-page .tm-pv-scroll, .tm-pv",
+              "delay": 1500,
+              "duration": 5000,
+              "maxSpeed": 95
+            }
+          ],
+          "dwell": 1200,
+          "sayFirst": true,
+          "say": "The tour highlights two projects. The rest, including work in progress, are open for you to explore and judge for yourself."
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "steps": [
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "closeAll"
+            },
+            {
+              "click": ".tm-folder[data-k='nf-contact']"
+            }
+          ],
+          "say": "Contact details and my resume are being finalised. Check back soon."
+        }
+      ],
+      "off": true,
+      "note": "OFF until the contact page and resume are finished. Remove \"off\" to bring it back (it sits between Projects and Medieval)."
+    },
+    {
+      "id": "medieval",
+      "title": "Medieval",
+      "steps": [
+        {
+          "overlay": {
+            "lines": [
+              "There's more to this portfolio than the terminal.",
+              "It has several themes, each with its own look, across 95 files.",
+              "I wanted the portfolio itself to show how I approach design."
+            ],
+            "hold": 2200
+          }
+        },
+        {
+          "theme": "medieval",
+          "sayFirst": true,
+          "say": "Medieval: the same portfolio as a library, where each book is a section.",
+          "do": [
+            {
+              "wait": 1200
+            },
+            {
+              "click": "#nx",
+              "repeat": 5,
+              "every": 1300,
+              "pause": 250
+            }
+          ],
+          "dwell": 1200
+        },
+        {
+          "theme": "medieval",
+          "do": [
+            {
+              "click": ".bk",
+              "nth": 1,
+              "pause": 500
+            },
+            {
+              "wait": 1500
+            },
+            {
+              "click": "#nx",
+              "repeat": 3,
+              "every": 1300,
+              "pause": 250
+            }
+          ],
+          "dwell": 1500
+        }
+      ]
+    },
+    {
+      "id": "retro",
+      "title": "Retro 1994",
+      "steps": [
+        {
+          "theme": "retro-1994",
+          "sayFirst": true,
+          "say": "1994: the same portfolio, as Windows 3.1 and Netscape.",
+          "do": [
+            {
+              "wait": 1500
+            },
+            {
+              "click": ".doc a",
+              "text": "My Projects",
+              "req": true,
+              "after": 2000
+            },
+            {
+              "click": ".doc a",
+              "text": "cipher compass",
+              "after": 2000
+            }
+          ],
+          "dwell": 1500
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI Chat",
+      "steps": [
+        {
+          "theme": "ai-chat",
+          "say": "This is the AI Chat. It isn't a live AI. It's a chat I wrote to answer questions about my work, so you can ask whatever the tour didn't cover.",
+          "dwell": 8000
+        }
+      ]
+    }
+  ],
+  "endFor": 8500,
+  "endLikeWhenFeatureExists": "If it left a good impression, a like would mean a lot."
+}

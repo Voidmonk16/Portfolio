@@ -1,0 +1,40 @@
+
+.tm-mx{position:absolute;inset:0;z-index:30;background:var(--bg);color:var(--fg);outline:none;font-family:"Share Tech Mono",monospace;
+  animation:tmMxFade calc(.5s / var(--tm-speed)) ease backwards}
+.tm-mx.tm-mx-out{animation:tmMxOut calc(320ms / var(--tm-speed)) ease forwards}
+.tm-mx-cv{position:absolute;inset:0;width:100%;height:100%;display:block;
+  animation:tmMxFade calc(1s / var(--tm-speed)) calc(.35s / var(--tm-speed)) ease backwards}
+
+.tm-mx-c{position:absolute;width:44px;height:44px;border:0 solid var(--line2);pointer-events:none;
+  animation:tmMxCorner calc(.6s / var(--tm-speed)) calc(.1s / var(--tm-speed)) cubic-bezier(.16,.82,.18,1) backwards}
+.tm-mx-tl{left:14px;top:calc(env(safe-area-inset-top,0px) + 14px);border-width:1px 0 0 1px;transform-origin:top left}
+.tm-mx-tr{right:14px;top:calc(env(safe-area-inset-top,0px) + 14px);border-width:1px 1px 0 0;transform-origin:top right}
+.tm-mx-bl{left:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);border-width:0 0 1px 1px;transform-origin:bottom left}
+.tm-mx-br{right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);border-width:0 1px 1px 0;transform-origin:bottom right}
+
+.tm-mx-hud{position:absolute;padding:3px 8px;font-size:10px;letter-spacing:.24em;color:var(--muted);white-space:nowrap;
+  background:color-mix(in srgb,var(--bg) 82%,transparent);pointer-events:none;
+  animation:tmMxText calc(.7s / var(--tm-speed)) calc(.45s / var(--tm-speed)) cubic-bezier(.16,.82,.18,1) backwards}
+.tm-mx-hud::before{content:"// ";color:var(--accent)}
+.tm-mx-h1{left:30px;top:calc(env(safe-area-inset-top,0px) + 26px)}
+.tm-mx-h2{left:30px;bottom:calc(env(safe-area-inset-bottom,0px) + 26px);animation-delay:calc(.6s / var(--tm-speed))}
+.tm-mx-h3{right:30px;bottom:calc(env(safe-area-inset-bottom,0px) + 26px);animation-delay:calc(.75s / var(--tm-speed))}
+.tm-mx-h2::before{content:""}
+.tm-mx-h2::after{content:"";display:inline-block;width:6px;height:6px;margin-left:10px;background:var(--accent);transform:rotate(45deg);animation:tmMxBlink 1.4s ease-in-out infinite}
+.tm-mx-h3::before{content:""}
+
+.tm-mx-close{position:absolute;right:30px;top:calc(env(safe-area-inset-top,0px) + 22px);width:116px;height:38px;font-size:11px;letter-spacing:.24em}
+.tm-mx-close .tm-tick,.tm-mx-close .tm-tail{width:13px;height:13px}
+.tm-mx-close span::before,.tm-mx-close span::after{width:12px}
+.tm-mx-close span::before{right:calc(100% + 10px)}
+.tm-mx-close span::after{left:calc(100% + 10px)}
+
+@keyframes tmMxFade{from{opacity:0}to{opacity:1}}
+@keyframes tmMxOut{to{opacity:0}}
+@keyframes tmMxCorner{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes tmMxText{from{opacity:0;clip-path:inset(0 100% 0 0);filter:blur(3px)}to{opacity:1;clip-path:inset(-4px -4px -4px -4px);filter:blur(0)}}
+@keyframes tmMxBlink{0%,100%{opacity:.25}50%{opacity:1}}
+
+@media(prefers-reduced-motion:reduce){
+  .tm-mx,.tm-mx *{animation-duration:1ms!important;animation-delay:0s!important}
+}

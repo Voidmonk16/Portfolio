@@ -1,0 +1,64 @@
+{
+  "title": "DRAGONFLY VS MOSQUITO",
+  "subtitle": "Small 2D arcade game",
+  "status": "PAUSED",
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "STATUS",
+      "INCOMPLETE // NOT IN ACTIVE DEVELOPMENT"
+    ],
+    [
+      "ENGINE",
+      "UNITY"
+    ],
+    [
+      "GENRE",
+      "2D ARCADE"
+    ],
+    [
+      "NOTE",
+      "MADE WHILE LEARNING UNITY"
+    ]
+  ],
+  "description": "A small 2D game where you play a dragonfly and have to kill mosquitoes to stay alive. Made while I was learning Unity. Incomplete and not in active development.",
+  "versions": [],
+  "index": [
+    {
+      "h": "DRAGONFLY VS MOSQUITO",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "label": "GAMEPLAY",
+      "src": "media/images/dragonfly/gameplay.webp"
+    },
+    {
+      "label": "DRAGONFLY",
+      "src": "media/images/dragonfly/dragonfly.webp"
+    },
+    {
+      "label": "MOSQUITOES",
+      "src": "media/images/dragonfly/mosquito.webp"
+    }
+  ]
+}

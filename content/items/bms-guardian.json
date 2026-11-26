@@ -1,0 +1,146 @@
+{
+  "title": "BMS GUARDIAN",
+  "subtitle": "Prototype defense for e-rickshaw battery modules",
+  "status": "PROTOTYPE",
+  "portrait": true,
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "PLATFORM",
+      "ANDROID // BUILD FROM SOURCE"
+    ],
+    [
+      "STACK",
+      "KOTLIN // NO THIRD-PARTY BLE LIBRARIES"
+    ],
+    [
+      "DESIGN",
+      "SINGLE ACTIVITY + FOREGROUND SERVICE"
+    ],
+    [
+      "LICENSE",
+      "APACHE 2.0 // OPEN SOURCE"
+    ],
+    [
+      "STATUS",
+      "PROTOTYPE // NOT TESTED ON REAL HARDWARE"
+    ],
+    [
+      "BUILT",
+      "JULY 2026"
+    ],
+    [
+      "LANGUAGES",
+      "ENGLISH // HINDI // BENGALI"
+    ]
+  ],
+  "description": "A prototype Android app that defends e-rickshaw battery modules from a Bluetooth hijack. It connects to the battery module first and holds the connection open, so an attacker finds no free slot. It is fully passive and sends no commands. Open source and not on the Play Store; tested only with simulated devices.",
+  "versions": [],
+  "index": [
+    {
+      "h": "BMS GUARDIAN",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        },
+        {
+          "t": "THE DEFENSE",
+          "p": "defense"
+        },
+        {
+          "t": "LIMITATIONS",
+          "p": "limits"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        },
+        {
+          "t": "RECORDINGS",
+          "p": "media",
+          "k": "recordings"
+        }
+      ]
+    },
+    {
+      "h": "LINKS",
+      "i": [
+        {
+          "t": "GITHUB",
+          "p": "link",
+          "href": "https://github.com/Voidmonk16/bms-guardian-android"
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "defense": {
+      "kind": "prose",
+      "paras": [
+        "# THE PROBLEM",
+        "During a real attack, e-rickshaws were hijacked over Bluetooth. Many battery modules ship with authentication disabled, so anyone nearby with a free app could connect and switch off the battery output, cutting power to the vehicle. I built BMS Guardian as a possible defense while the attack was happening. That attack has since ended.",
+        "# THE DEFENSE",
+        "A Bluetooth peripheral can hold only one connection at a time. BMS Guardian connects first and keeps the connection open, so an attacker finds no free slot and is refused. This is called a channel lock.",
+        "> It sends nothing to the battery module. The connection is entirely passive.",
+        "The app scans for known modules, reconnects instantly if the link drops, warns if a module allows several connections, and runs as a foreground service that survives app close and reboot."
+      ]
+    },
+    "limits": {
+      "kind": "points",
+      "items": [
+        [
+          "NO REAL HARDWARE TESTING",
+          "Tested only with simulated devices (nRF Connect on a second phone). A real e-rickshaw battery module may behave differently."
+        ],
+        [
+          "MULTI-CONNECTION MODULES",
+          "Some modules accept more than one connection. The app warns about this, but a channel lock alone cannot fully protect them."
+        ],
+        [
+          "STARTUP WINDOW",
+          "There is a short gap of a few seconds between power-on and the app connecting."
+        ],
+        [
+          "ANDROID LIMITS",
+          "Needs a phone running alongside the vehicle, and phone battery savers may stop the service. Tested on Android 13+; a known issue on Android 10 is still open."
+        ],
+        [
+          "A WORKAROUND, NOT A FIX",
+          "The root cause is how the hardware is configured. Only a firmware or hardware change fixes it."
+        ]
+      ],
+      "foot": "These limits are documented in the repository because accuracy matters in a security tool."
+    }
+  },
+  "media": [
+    {
+      "label": "MAIN SCREEN",
+      "src": "media/images/bms_guardian/bms1.webp"
+    },
+    {
+      "label": "VEHICLE PROTECTED",
+      "src": "media/images/bms_guardian/bms2.webp"
+    },
+    {
+      "label": "SEARCHING",
+      "src": "media/images/bms_guardian/bms3.webp"
+    }
+  ],
+  "recordings": [
+   
+    {
+      "label": "RECORDING",
+      "src": "media/video/bms_guardian/b1.webm"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "PROJECT SQUARE",
+  "subtitle": "A 2D platformer that roasts you",
+  "status": "IN PROGRESS",
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "STATUS",
+      "WORK IN PROGRESS"
+    ],
+    [
+      "ENGINE",
+      "UNITY // C#"
+    ],
+    [
+      "GENRE",
+      "2D PLATFORMER"
+    ],
+    [
+      "TWIST",
+      "RAGE-BAITING ROASTING UI"
+    ]
+  ],
+  "description": "A 2D platformer with a rage-baiting UI that roasts you when you fail.",
+  "versions": [],
+  "index": [
+    {
+      "h": "PROJECT SQUARE",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "label": "GAMEPLAY",
+      "src": "media/images/project_square/img1.webp"
+    },
+    {
+      "label": "THE ROAST",
+      "src": "media/images/project_square/img2.webp"
+    },
+    {
+      "label": "LEVEL",
+      "src": "media/images/project_square/menu.webp"
+    }
+  ]
+}

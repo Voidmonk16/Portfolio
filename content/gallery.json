@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "categories": [
+    { "key": "game-art", "title": "2D GAME ART", "tag": "GAME ART", "note": "2D GAME ART" },
+    { "key": "icons-logos", "title": "ICONS & LOGOS", "tag": "LOGO", "note": "ICONS & LOGOS" },
+    { "key": "sketchbook", "title": "SKETCHBOOK", "tag": "PERSONAL", "note": "SKETCHBOOK // PERSONAL // FACE DOWN", "backTitle": "SKETCH", "hidden": true }
+  ],
+  "items": [
+    { "id": "amp-warlord", "cat": "game-art", "title": "AMP WARLORD", "src": "media/images/art_gallery/game_art/amp-warlord.png" },
+    { "id": "bacteriophage-sprites", "cat": "game-art", "title": "BACTERIOPHAGE SPRITES", "src": "media/images/art_gallery/game_art/bacteriophage-sprites.png" },
+    { "id": "lyso", "cat": "game-art", "title": "LYSO", "src": "media/images/art_gallery/game_art/lyso.png" },
+    { "id": "nacio", "cat": "game-art", "title": "NACIO", "src": "media/images/art_gallery/game_art/nacio.png" },
+    { "id": "nano-bot", "cat": "game-art", "title": "NANO BOT", "src": "media/images/art_gallery/game_art/nano-bot.png" },
+    { "id": "penicillin", "cat": "game-art", "title": "PENICILLIN", "src": "media/images/art_gallery/game_art/penicillin.png" },
+    { "id": "prototype-22", "cat": "game-art", "title": "PROTOTYPE 22", "src": "media/images/art_gallery/game_art/prototype-22.png" },
+    { "id": "tiger-sprite", "cat": "game-art", "title": "TIGER SPRITE", "src": "media/images/art_gallery/game_art/tiger-sprite.png" },
+    { "id": "wbc", "cat": "game-art", "title": "WBC", "src": "media/images/art_gallery/game_art/wbc.png" },
+
+    { "id": "cipher-compass-icon", "cat": "icons-logos", "title": "CIPHER COMPASS ICON", "src": "media/images/art_gallery/icons_logos/cipher-compass-icon.png" },
+    { "id": "tiger-app-logo", "cat": "icons-logos", "title": "TIGER APP LOGO", "src": "media/images/art_gallery/icons_logos/tiger-app-logo.png" },
+    { "id": "vora-logo-gold", "cat": "icons-logos", "title": "VORA LOGO // GOLD", "src": "media/images/art_gallery/icons_logos/vora-logo-gold.png", "foil": "gold" },
+    { "id": "vora-logo-silver", "cat": "icons-logos", "title": "VORA LOGO // SILVER", "src": "media/images/art_gallery/icons_logos/vora-logo-silver.png", "foil": "silver" },
+
+    { "id": "lord-muruga", "cat": "sketchbook", "title": "LORD MURUGA", "src": "media/images/art_gallery/sketchbook/lord-muruga.png" },
+    { "id": "lord-rama", "cat": "sketchbook", "title": "LORD RAMA", "src": "media/images/art_gallery/sketchbook/lord-rama.png" },
+    { "id": "mahadev", "cat": "sketchbook", "title": "MAHADEV", "src": "media/images/art_gallery/sketchbook/mahadev.png" }
+  ]
+}

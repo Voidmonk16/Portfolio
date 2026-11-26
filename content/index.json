@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "folders": [
+    {
+      "key": "nf-about",
+      "title": "ABOUT",
+      "items": [
+        {
+          "name": "dossier",
+          "meta": "PLACEHOLDER",
+          "desc": "Real content comes later.",
+          "page": false
+        }
+      ]
+    },
+    {
+      "key": "nf-projects",
+      "title": "PROJECTS",
+      "items": [
+        {
+          "name": "cipher-compass",
+          "meta": "LIVE // GOOGLE PLAY",
+          "desc": "Encrypted vault hidden inside a compass app."
+        },
+        {
+          "name": "chess-of-chaos",
+          "meta": "LIVE // GOOGLE PLAY",
+          "desc": "Chess variant ruled by dice and piece abilities."
+        },
+        {
+          "name": "bms-guardian",
+          "meta": "PROTOTYPE // OPEN SOURCE",
+          "desc": "Passive BLE channel-lock defense for e-rickshaw battery modules."
+        },
+        {
+          "name": "indian-bison-mount",
+          "meta": "LIVE // CURSEFORGE",
+          "desc": "Minecraft Bedrock add-on."
+        },
+        {
+          "name": "dioo",
+          "meta": "LIVE // ITCH.IO",
+          "desc": "First game, built in under 9 hours."
+        }
+      ]
+    },
+    {
+      "key": "nf-wip",
+      "title": "WIP",
+      "items": [
+        {
+          "name": "project-vedas",
+          "meta": "FLUTTER // IN PROGRESS",
+          "desc": "Offline adaptive exam-prep app."
+        },
+        {
+          "name": "project-cls",
+          "meta": "CLASSIFIED",
+          "desc": "Classified.",
+          "page": false
+        },
+        {
+          "name": "bacteria-wars",
+          "meta": "UNITY // PAUSED",
+          "desc": "2D top-down swarm shooter."
+        },
+        {
+          "name": "dragonfly-vs-mosquito",
+          "meta": "UNITY // INCOMPLETE",
+          "desc": "Small 2D arcade game."
+        },
+        {
+          "name": "project-square",
+          "meta": "UNITY // IN PROGRESS",
+          "desc": "2D platformer with a roasting UI."
+        }
+      ]
+    },
+    {
+      "key": "nf-gallery",
+      "title": "ART GALLERY",
+      "items": []
+    },
+    {
+      "key": "nf-contact",
+      "title": "CONTACT",
+      "items": [
+        {
+          "name": "email",
+          "meta": "PLACEHOLDER",
+          "desc": "Real content comes later.",
+          "page": false
+        }
+      ]
+    }
+  ],
+  "files": {
+    "key": "nf-files",
+    "title": "FILES",
+    "sections": [
+      {
+        "name": "about",
+        "title": "ABOUT",
+        "root": "nf-about",
+        "desc": "Who I am."
+      },
+      {
+        "name": "projects",
+        "title": "PROJECTS",
+        "root": "nf-projects",
+        "desc": "Shipped and live work."
+      },
+      {
+        "name": "wip",
+        "title": "WIP",
+        "root": "nf-wip",
+        "desc": "Work in progress."
+      },
+      {
+        "name": "art-gallery",
+        "title": "ART GALLERY",
+        "root": "nf-gallery",
+        "desc": "Logos, icons and artwork I made."
+      },
+      {
+        "name": "contact",
+        "title": "CONTACT",
+        "root": "nf-contact",
+        "desc": "How to reach me."
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>404 — Signal Lost | VoidMonk</title>
+<link rel="icon" type="image/svg+xml" href="/Portfolio/media/icons/voidmonk-logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Rajdhani:wght@500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+/* Same tokens as the intro / terminal theme (dark). Self-contained on purpose: a 404 can be served from any path, so it uses no relative files. */
+:root{--bg:#080b0c;--fg:#edf1ef;--muted:#8c9592;--dim:#4b5250;--line:#39403e;--line2:#59615e;--accent:#d85a4f}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(circle at 50% 50%,rgba(120,130,128,.055),transparent 44%),linear-gradient(135deg,#06090a 0%,#0d1213 48%,#171d1d 100%);
+  color:var(--fg);font-family:Rajdhani,"Segoe UI",system-ui,sans-serif;letter-spacing:.08em;overflow:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;
+  background:linear-gradient(90deg,transparent 49.95%,var(--line) 50%,transparent 50.05%),linear-gradient(0deg,transparent 49.95%,var(--line) 50%,transparent 50.05%);
+  background-size:160px 160px;-webkit-mask-image:radial-gradient(circle,#000,transparent 72%);mask-image:radial-gradient(circle,#000,transparent 72%)}
+
+/* corner brackets + HUD labels */
+.c{position:fixed;width:44px;height:44px;border:0 solid var(--line2);pointer-events:none;animation:pop .6s .1s cubic-bezier(.16,.82,.18,1) backwards}
+.c.tl{left:14px;top:calc(env(safe-area-inset-top,0px) + 14px);border-width:1px 0 0 1px;transform-origin:top left}
+.c.tr{right:14px;top:calc(env(safe-area-inset-top,0px) + 14px);border-width:1px 1px 0 0;transform-origin:top right}
+.c.bl{left:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);border-width:0 0 1px 1px;transform-origin:bottom left}
+.c.br{right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);border-width:0 1px 1px 0;transform-origin:bottom right}
+.hud{position:fixed;font:10px "Share Tech Mono",ui-monospace,monospace;letter-spacing:.24em;color:var(--muted);white-space:nowrap;animation:reveal .7s .4s cubic-bezier(.16,.82,.18,1) backwards}
+.hud b{color:var(--accent);font-weight:400}
+.hud.t{left:30px;top:calc(env(safe-area-inset-top,0px) + 26px)}
+.hud.b{right:30px;bottom:calc(env(safe-area-inset-bottom,0px) + 26px)}
+
+main{position:relative;z-index:1;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2vh,18px);
+  padding:72px 20px calc(72px + env(safe-area-inset-bottom,0px));text-align:center}
+.k{font:11px "Share Tech Mono",ui-monospace,monospace;letter-spacing:.3em;color:var(--muted);animation:reveal .7s .2s cubic-bezier(.16,.82,.18,1) backwards}
+.k::before{content:"// ";color:var(--accent)}
+h1{margin:0;font-family:"Black Ops One",Rajdhani,sans-serif;font-weight:400;font-size:clamp(5rem,22vw,11rem);line-height:.9;letter-spacing:.04em;animation:rise 1s .3s cubic-bezier(.12,.86,.2,1) backwards}
+h1 span{color:var(--accent)}
+.sub{font-size:clamp(.9rem,2vw,1.2rem);font-weight:600;letter-spacing:.5em;padding-left:.5em;color:var(--muted);animation:reveal .8s .7s cubic-bezier(.16,.82,.18,1) backwards}
+
+/* terminal output */
+.term{width:min(560px,100%);margin-top:clamp(4px,1.5vh,14px);text-align:left;font:13px/1.8 "Share Tech Mono",ui-monospace,monospace;letter-spacing:.06em;color:var(--muted)}
+.term p{margin:0;white-space:pre-wrap;word-break:break-word;animation:reveal .5s cubic-bezier(.16,.82,.18,1) backwards}
+.term p:nth-child(1){animation-delay:1s}.term p:nth-child(2){animation-delay:1.35s}.term p:nth-child(3){animation-delay:1.7s}.term p:nth-child(4){animation-delay:2.05s}
+.term .err{color:var(--accent)}
+.term .cmd{color:var(--fg)}
+.row{display:flex;align-items:center;gap:8px;margin-top:6px;animation:reveal .6s 2.2s cubic-bezier(.16,.82,.18,1) backwards}
+.ps{color:var(--accent);font:600 11px Rajdhani,sans-serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+input{flex:1;min-width:0;height:28px;padding:0;border:0;border-bottom:1px solid var(--line);outline:0;background:none;color:var(--fg);font:inherit;letter-spacing:inherit;caret-color:var(--accent);border-radius:0}
+input:focus{border-bottom-color:var(--accent)}
+input::placeholder{color:var(--dim)}
+
+/* buttons: same corner-bracket language as the intro / terminal */
+.btns{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;margin-top:clamp(8px,2vh,18px)}
+.btn{position:relative;display:inline-block;width:176px;height:52px;padding:0;border:0;background:none;color:var(--fg);cursor:pointer;text-decoration:none;
+  font:600 13px/52px Rajdhani,sans-serif;letter-spacing:.28em;text-align:center;-webkit-tap-highlight-color:transparent;outline:none;animation:reveal .7s 2.4s cubic-bezier(.16,.82,.18,1) backwards}
+.btn::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(var(--line2),var(--line2)) left top/18px 1px no-repeat,linear-gradient(var(--line2),var(--line2)) right bottom/18px 1px no-repeat}
+.btn::after{content:"";position:absolute;left:10px;right:10px;top:50%;height:1px;background:var(--line);transform:scaleX(.82);transition:transform .25s,background .22s,box-shadow .25s}
+.btn i{position:absolute;width:16px;height:16px;border:0 solid var(--line2);transition:border-color .2s}
+.btn i:first-child{left:0;top:0;border-width:2px 0 0 2px}
+.btn i:last-child{right:0;bottom:0;border-width:0 2px 2px 0}
+.btn span{position:relative;z-index:1;background:transparent}
+.btn:hover::after,.btn:focus-visible::after{transform:scaleX(1);background:var(--accent);box-shadow:0 0 7px var(--accent)}
+.btn:hover i,.btn:focus-visible i{border-color:var(--accent)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+input:focus-visible{outline-offset:2px}
+
+@keyframes reveal{from{opacity:0;clip-path:inset(0 100% 0 0);filter:blur(3px)}to{opacity:1;clip-path:inset(-6px -6px -6px -6px);filter:blur(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+@media(max-width:650px){.hud{display:none}input{font-size:16px}.btns{gap:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+<div class="hud t">VOIDMONK // SYSTEM <b>●</b></div>
+<div class="hud b">ERROR // PATH NOT FOUND</div>
+
+<main>
+  <div class="k">ERROR</div>
+  <h1>4<span>0</span>4</h1>
+  <div class="sub">SIGNAL LOST</div>
+
+  <section class="term" aria-label="Terminal">
+    <div id="out" aria-live="polite">
+      <p class="cmd">&gt; locate <span id="path">this page</span></p>
+      <p class="err">error: path not found</p>
+      <p>hint: it may have moved, or it never existed</p>
+      <p>type help for commands</p>
+    </div>
+    <label class="row"><span class="ps">voidmonk@dev:~$</span><input id="cmd" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="try home" aria-label="Terminal command line"></label>
+  </section>
+
+  <div class="btns">
+    <a class="btn" id="home" href="/Portfolio/"><i></i><span>RETURN HOME</span><i></i></a>
+    <button class="btn" id="back" type="button"><i></i><span>GO BACK</span><i></i></button>
+  </div>
+</main>
+
+<script>
+(function(){
+  var out=document.getElementById('out'),cmd=document.getElementById('cmd'),home=document.getElementById('home'),ROOT=home.getAttribute('href');
+  document.getElementById('path').textContent=location.pathname+location.search+location.hash;
+
+  function back(){ if(history.length>1&&document.referrer)history.back(); else location.href=ROOT; }
+  document.getElementById('back').addEventListener('click',back);
+
+  function print(t,cls){
+    var p=document.createElement('p');if(cls)p.className=cls;p.style.animation='none';p.textContent=t;out.appendChild(p);
+    while(out.children.length>12)out.removeChild(out.firstElementChild);
+  }
+  var cmds={
+    help:function(){return['help ........ list commands','home ........ return to the portfolio','back ........ go back','clear ....... clear the screen']},
+    home:function(){print('opening portfolio...');setTimeout(function(){location.href=ROOT},300);return[]},
+    reboot:function(){return cmds.home()},
+    back:function(){print('going back...');setTimeout(back,300);return[]},
+    clear:function(){out.textContent='';return[]}
+  };
+  cmd.addEventListener('keydown',function(e){
+    if(e.key!=='Enter')return;
+    var raw=cmd.value.trim();cmd.value='';if(!raw)return;
+    print('> '+raw,'cmd');
+    var f=cmds[raw.split(/\s+/)[0].toLowerCase()];
+    if(!f){print('command not found: '+raw.split(/\s+/)[0]+' — type help','err');return}
+    f().forEach(function(l){print(l)});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+:root{
+  --bg1:#6b0f1d;
+  --bg2:#1f0206;
+  --ink:#f7ede2;
+  --chip:rgba(28, 5, 10, 0.72);
+  --gold:#d4af37;
+  --gold-glow:rgba(212, 175, 55, 0.45);
+  box-sizing:border-box;
+}
+
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg1:#5c0c17;
+    --bg2:#160205;
+    --ink:#f7ede2;
+    --chip:rgba(25, 3, 8, 0.78);
+  }
+}
+
+:root[data-theme="dark"]{
+  --bg1:#5c0c17;
+  --bg2:#160205;
+  --ink:#f7ede2;
+  --chip:rgba(25, 3, 8, 0.78);
+}
+
+body[data-theme="medieval"]{
+  background-color:#4a0710 !important;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse 60% 50% at 30% 25%,rgba(255,110,120,.28),transparent 70%),linear-gradient(115deg,transparent 28%,rgba(255,150,150,.1) 42%,rgba(255,200,200,.15) 47%,transparent 62%),linear-gradient(75deg,transparent 55%,rgba(0,0,0,.28) 70%,transparent 86%),radial-gradient(ellipse at 50% 50%,var(--bg1),var(--bg2) 88%) !important;
+  background-size:160px 160px,auto,auto,auto,auto !important;
+  overflow:hidden !important;
+  user-select:none;
+  -webkit-user-select:none;
+  font:13px/1.4 "Cinzel", "EB Garamond", Georgia, serif;
+  color:var(--ink);
+}
+
+.med-root{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  margin:0;
+  padding:0;
+  background-color:#4a0710;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse 60% 50% at 30% 25%,rgba(255,110,120,.28),transparent 70%),linear-gradient(115deg,transparent 28%,rgba(255,150,150,.1) 42%,rgba(255,200,200,.15) 47%,transparent 62%),linear-gradient(75deg,transparent 55%,rgba(0,0,0,.28) 70%,transparent 86%),radial-gradient(ellipse at 50% 50%,var(--bg1),var(--bg2) 88%);
+  background-size:160px 160px,auto,auto,auto,auto;
+  overflow:hidden;
+  user-select:none;
+  -webkit-user-select:none;
+  font:13px/1.4 "Cinzel", "EB Garamond", Georgia, serif;
+  color:var(--ink);
+  z-index:1;
+}
+
+.med-root canvas{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  touch-action:none;
+  cursor:grab;
+  z-index:0;
+}
+.med-root canvas:active{cursor:grabbing}
+
+
+.med-root #med-bar{
+  position:fixed;
+  left:50%;
+  transform:translateX(-50%);
+  bottom:calc(22px + env(safe-area-inset-bottom,0px));
+  z-index:3;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  pointer-events:none;
+}
+
+.med-root #med-hud{
+  width:230px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:2px;
+  text-align:center;
+  pointer-events:none;
+}
+.med-root #med-hud .hud-title{
+  font-family:"Cinzel Decorative","Cinzel",Georgia,serif;
+  font-weight:700;
+  font-size:12px;
+  letter-spacing:.14em;
+  color:var(--gold);
+  opacity:.9;
+  text-shadow:0 1px 4px rgba(0,0,0,.7);
+}
+.med-root #med-hud .hud-page{
+  font-family:"EB Garamond",Georgia,serif;
+  font-style:italic;
+  font-size:13px;
+  letter-spacing:.03em;
+  color:rgba(242,230,214,.72);
+  text-shadow:0 1px 4px rgba(0,0,0,.7);
+}
+
+.med-root .a{
+  position:static;
+  flex:none;
+  width:38px;
+  height:38px;
+  padding:0;
+  display:grid;
+  place-items:center;
+  border:1px solid rgba(212,175,55,.38);
+  border-radius:50%;
+  background:rgba(22,3,7,.6);
+  color:var(--gold);
+  cursor:pointer;
+  opacity:.8;
+  pointer-events:auto;
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  box-shadow:0 3px 10px rgba(0,0,0,.45);
+  transition:opacity .25s ease,border-color .25s ease,box-shadow .25s ease,transform .25s ease;
+}
+.med-root .a:hover{
+  opacity:1;
+  border-color:var(--gold);
+  box-shadow:0 0 12px rgba(212,175,55,.45),0 3px 12px rgba(0,0,0,.55);
+  transform:scale(1.06);
+}
+.med-root .a.off{opacity:0;pointer-events:none}
+
+.med-root #hint{
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:calc(74px + env(safe-area-inset-bottom,0px));
+  text-align:center;
+  opacity:.5;
+  font-family:"Cinzel","EB Garamond",Georgia,serif;
+  font-size:10.5px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:#f2e4d4;
+  text-shadow:0 2px 6px rgba(0,0,0,.7);
+  transition:opacity .6s ease;
+  pointer-events:none;
+  z-index:2;
+}
+
+.med-root #shelf{
+  position:fixed;
+  z-index:3;
+  left:calc(24px + env(safe-area-inset-left,0px));
+  top:50%;
+  transform:translateY(-50%);
+  width:212px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.med-root .shelf-label{
+  font-family:"Cinzel",Georgia,serif;
+  font-size:10px;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:rgba(212,175,55,.7);
+  text-shadow:0 1px 3px rgba(0,0,0,.6);
+  padding-left:2px;
+}
+.med-root .shelf-books{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.med-root .bk{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  height:46px;
+  padding:0 14px 0 14px;
+  text-align:left;
+  color:#f4e4bd;
+  cursor:pointer;
+  border:1px solid rgba(212,175,55,.3);
+  border-radius:3px;
+  background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(0,0,0,.34)),var(--c);
+  box-shadow:inset 6px 0 0 rgba(0,0,0,.28),inset 0 1px 0 rgba(255,235,180,.18),0 4px 10px rgba(0,0,0,.55);
+  transition:transform .25s cubic-bezier(.2,.8,.3,1),box-shadow .25s ease,border-color .25s ease;
+}
+.med-root .bk .n{
+  flex:none;
+  width:22px;
+  margin-left:4px;
+  text-align:center;
+  font-family:"Cinzel",Georgia,serif;
+  font-weight:700;
+  font-size:13px;
+  color:var(--gold);
+}
+.med-root .bk .txt{
+  display:flex;
+  flex-direction:column;
+  gap:1px;
+  min-width:0;
+}
+.med-root .bk .t{
+  font-family:"Cinzel",Georgia,serif;
+  font-weight:600;
+  font-size:11.5px;
+  letter-spacing:.08em;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.med-root .bk .s{
+  font-family:"EB Garamond",Georgia,serif;
+  font-style:italic;
+  font-size:12px;
+  opacity:.72;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.med-root .bk:hover,.med-root .bk:focus-visible{
+  transform:translateX(6px);
+  border-color:var(--gold);
+  box-shadow:inset 6px 0 0 rgba(0,0,0,.28),0 6px 16px rgba(0,0,0,.7),0 0 12px rgba(212,175,55,.35);
+}
+.med-root .bk.on{
+  transform:translateX(10px);
+  border-color:var(--gold);
+  box-shadow:inset 6px 0 0 rgba(0,0,0,.28),0 0 0 1px rgba(212,175,55,.8),0 0 16px rgba(212,175,55,.45),0 4px 10px rgba(0,0,0,.6);
+}
+
+@media (max-height:520px){
+  .med-root .bk{height:38px}
+  .med-root .bk .s{display:none}
+  .med-root .shelf-books{gap:6px}
+}
+
+@media (max-width:900px){
+  .med-root #shelf{
+    left:50%;
+    top:auto;
+    bottom:calc(14px + env(safe-area-inset-bottom,0px));
+    transform:translateX(-50%);
+    width:calc(100% - 24px);
+    max-width:520px;
+  }
+  .med-root .shelf-label{display:none}
+  .med-root .shelf-books{flex-direction:row;gap:6px}
+
+  .med-root .bk{
+    flex:1 1 0;
+    min-width:0;
+    height:48px;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:1px;
+    padding:0 4px;
+    text-align:center;
+    box-shadow:inset 3px 0 0 rgba(0,0,0,.28),inset 0 1px 0 rgba(255,235,180,.18),0 3px 8px rgba(0,0,0,.55);
+  }
+  .med-root .bk .n{width:auto;margin:0;font-size:10px;line-height:1}
+  .med-root .bk .txt{align-items:center;max-width:100%}
+  .med-root .bk .t{font-size:clamp(7.5px,2.1vw,9.5px);letter-spacing:.03em;max-width:100%}
+  .med-root .bk .s{display:none}
+  .med-root .bk:hover,.med-root .bk:focus-visible{transform:none}
+  .med-root .bk.on{transform:translateY(-4px)}
+
+  .med-root #med-bar{
+    width:calc(100% - 24px);
+    max-width:520px;
+    justify-content:space-between;
+    bottom:calc(76px + env(safe-area-inset-bottom,0px));
+  }
+  .med-root #med-hud{width:auto;flex:1;min-width:0}
+  .med-root #med-hud .hud-title{font-size:11px}
+  .med-root #med-hud .hud-page{font-size:12.5px}
+  .med-root #hint{bottom:calc(128px + env(safe-area-inset-bottom,0px));font-size:9.5px}
+}

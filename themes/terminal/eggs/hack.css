@@ -1,0 +1,61 @@
+/* /hack easter egg. Every class is prefixed tm-hk- . Colours come only from the intro tokens. Uses .tm-btn from theme.css. */
+
+.tm-hk{position:absolute;inset:0;z-index:30;color:var(--fg);outline:none;font-family:"Share Tech Mono",monospace;
+  background:radial-gradient(circle at 50% 50%,rgba(120,130,128,.055),transparent 44%),var(--bg-grad);
+  animation:tmHkFade calc(.4s / var(--tm-speed)) ease backwards}
+.tm-hk.tm-hk-out-anim{animation:tmHkOut calc(320ms / var(--tm-speed)) ease forwards}
+
+.tm-hk-c{position:absolute;width:44px;height:44px;border:0 solid var(--line2);pointer-events:none;
+  animation:tmHkCorner calc(.6s / var(--tm-speed)) calc(.1s / var(--tm-speed)) cubic-bezier(.16,.82,.18,1) backwards}
+.tm-hk-tl{left:14px;top:calc(env(safe-area-inset-top,0px) + 14px);border-width:1px 0 0 1px;transform-origin:top left}
+.tm-hk-tr{right:14px;top:calc(env(safe-area-inset-top,0px) + 14px);border-width:1px 1px 0 0;transform-origin:top right}
+.tm-hk-bl{left:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);border-width:0 0 1px 1px;transform-origin:bottom left}
+.tm-hk-br{right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);border-width:0 1px 1px 0;transform-origin:bottom right}
+.tm-hk-hud{position:absolute;padding:3px 8px;font-size:10px;letter-spacing:.24em;color:var(--muted);white-space:nowrap;pointer-events:none;
+  animation:tmHkText calc(.7s / var(--tm-speed)) calc(.4s / var(--tm-speed)) cubic-bezier(.16,.82,.18,1) backwards}
+.tm-hk-hud::before{content:"// ";color:var(--accent)}
+.tm-hk-h1{left:30px;top:calc(env(safe-area-inset-top,0px) + 26px)}
+.tm-hk-h2{left:30px;bottom:calc(env(safe-area-inset-bottom,0px) + 26px);animation-delay:calc(.55s / var(--tm-speed))}
+.tm-hk-h2::after{content:"";display:inline-block;width:6px;height:6px;margin-left:10px;background:var(--accent);transform:rotate(45deg);animation:tmHkBlink 1.4s ease-in-out infinite}
+.tm-hk-h3{right:30px;bottom:calc(env(safe-area-inset-bottom,0px) + 26px);animation-delay:calc(.7s / var(--tm-speed))}
+.tm-hk-h3::before{content:""}
+
+.tm-hk-close{position:absolute;z-index:3;right:30px;top:calc(env(safe-area-inset-top,0px) + 22px);width:116px;height:38px;font-size:11px;letter-spacing:.24em}
+.tm-hk-close .tm-tick,.tm-hk-close .tm-tail{width:13px;height:13px}
+.tm-hk-close span::before,.tm-hk-close span::after{width:12px}
+.tm-hk-close span::before{right:calc(100% + 10px)}
+.tm-hk-close span::after{left:calc(100% + 10px)}
+
+.tm-hk-win{position:absolute;left:clamp(30px,4vw,56px);right:clamp(30px,4vw,56px);top:calc(env(safe-area-inset-top,0px) + 76px);bottom:calc(env(safe-area-inset-bottom,0px) + 56px);display:flex;flex-direction:column;min-height:0}
+.tm-hk-win::before{content:"";position:absolute;inset:0;border:1px solid var(--line2);pointer-events:none;z-index:2;
+  animation:tmHkFrame calc(1s / var(--tm-speed)) calc(.15s / var(--tm-speed)) cubic-bezier(.16,.82,.18,1) backwards}
+.tm-hk-title{flex:0 0 auto;padding:8px 14px;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.22em;color:var(--muted);
+  animation:tmHkText calc(.7s / var(--tm-speed)) calc(.5s / var(--tm-speed)) cubic-bezier(.16,.82,.18,1) backwards}
+.tm-hk-out{flex:1;min-height:0;overflow-y:auto;padding:14px 16px;font-size:clamp(11px,1.05vw,14px);line-height:1.55;letter-spacing:.04em;scrollbar-width:none}
+.tm-hk-out::-webkit-scrollbar{display:none}
+.tm-hk-l{white-space:pre-wrap;word-break:break-word;color:color-mix(in srgb,var(--fg) 86%,transparent)}
+.tm-hk-l:empty{min-height:1.55em}
+.tm-hk-dim{color:var(--muted)}
+.tm-hk-ok{color:var(--fg)}
+.tm-hk-hi{color:var(--accent)}
+
+.tm-hk-ps{color:var(--fg)}
+.tm-hk-cur{display:inline-block;width:.6em;height:1.05em;margin-left:2px;background:var(--accent);vertical-align:-.17em;animation:tmHkCursor 1s steps(1) infinite}
+.tm-hk-in{width:min(30ch,60%);padding:0;border:0;outline:0;background:none;color:var(--fg);font:inherit;letter-spacing:inherit;caret-color:var(--accent)}
+
+@keyframes tmHkFade{from{opacity:0}to{opacity:1}}
+@keyframes tmHkOut{to{opacity:0}}
+@keyframes tmHkCorner{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes tmHkFrame{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes tmHkText{from{opacity:0;clip-path:inset(0 100% 0 0);filter:blur(3px)}to{opacity:1;clip-path:inset(-4px -4px -4px -4px);filter:blur(0)}}
+@keyframes tmHkBlink{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes tmHkCursor{0%,49%{opacity:1}50%,100%{opacity:0}}
+
+@media(max-width:650px){
+  .tm-hk-win{left:14px;right:14px}
+  .tm-hk-in{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  .tm-hk,.tm-hk *{animation-duration:1ms!important;animation-delay:0s!important}
+  .tm-hk-cur,.tm-hk-h2::after{animation:none!important}
+}

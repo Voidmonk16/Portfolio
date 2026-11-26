@@ -1,0 +1,68 @@
+{
+  "title": "BACTERIA WARS",
+  "subtitle": "Immune system roguelike",
+  "status": "PAUSED",
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "STATUS",
+      "PAUSED // ABOUT HALF WAY"
+    ],
+    [
+      "ENGINE",
+      "UNITY // C#"
+    ],
+    [
+      "GENRE",
+      "2D TOP-DOWN SWARM SHOOTER"
+    ],
+    [
+      "NOTE",
+      "MY FIRST BIG UNITY PROJECT"
+    ]
+  ],
+  "description": "A 2D top-down swarm shooter where immune-system heroes fight waves of enemies. My first big Unity project. About half way there and not in active development right now.",
+  "versions": [],
+  "index": [
+    {
+      "h": "BACTERIA WARS",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "label": "GAMEPLAY",
+      "src": "media/images/bacteria_wars/bw2.webp"
+    },
+    {
+      "label": "HEROES",
+      "src": "media/images/bacteria_wars/bw1.webp"
+    },
+    {
+      "label": "SCREENSHOTS",
+      "src": "media/images/bacteria_wars/bw3.webp"
+    },
+    {
+      "label": "SCREENSHOTS",
+      "src": "media/images/bacteria_wars/bw4.webp"
+    }
+  ]
+}

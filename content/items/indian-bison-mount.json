@@ -1,0 +1,151 @@
+{
+  "title": "INDIAN BISON MOUNT",
+  "subtitle": "A rideable Gaur for Minecraft Bedrock",
+  "status": "LIVE",
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "PLATFORM",
+      "MINECRAFT BEDROCK"
+    ],
+    [
+      "TYPE",
+      "ADD-ON // MOB"
+    ],
+    [
+      "RELEASE",
+      "CURSEFORGE"
+    ],
+    [
+      "DOWNLOADS",
+      "1000+"
+    ],
+    [
+      "MINECRAFT",
+      "1.20 // 1.21 // 1.21.132"
+    ],
+    [
+      "BUILT IN",
+      "ABOUT A WEEK"
+    ],
+    [
+      "ORIGIN",
+      "MY FIRST MOD"
+    ]
+  ],
+  "description": "A rideable Indian Bison (Gaur) for Minecraft Bedrock: a heavy-duty mount with 120 health, found on the borders of jungle biomes. Tame it with pumpkin pie, equip a saddle and ride. My first mod, built in about a week.",
+  "versions": [
+    {
+      "v": "VERSION 1.0",
+      "note": "Latest release. Jan 23, 2026. Minecraft 1.21.132.",
+      "status": "LIVE"
+    }
+  ],
+  "index": [
+    {
+      "h": "INDIAN BISON MOUNT",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        },
+        {
+          "t": "THE STORY",
+          "p": "story"
+        },
+        {
+          "t": "FEATURES",
+          "p": "features"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        },
+        {
+          "t": "RECORDINGS",
+          "p": "media",
+          "k": "recordings"
+        }
+      ]
+    },
+    {
+      "h": "LINKS",
+      "i": [
+        {
+          "t": "CURSEFORGE",
+          "p": "link",
+          "href": "https://www.curseforge.com/minecraft-bedrock/addons/indian-bison-mount"
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "story": {
+      "kind": "prose",
+      "paras": [
+        "My friend and I wanted a mount to travel around our Minecraft world, so we went looking for mods. We could not find one that was simply an addition to the world.",
+        "So I made one. The Indian Bison took about a week, and it was my first mod.",
+        "It has since passed 1000 downloads on CurseForge."
+      ]
+    },
+    "features": {
+      "kind": "points",
+      "items": [
+        [
+          "HEAVYWEIGHT",
+          "120 health (60 hearts), high knockback resistance and strong attacks."
+        ],
+        [
+          "TAMING & RIDING",
+          "Feed it pumpkin pie (it can take several) to tame it, then equip a saddle to ride. It is fast and jumps high."
+        ],
+        [
+          "HEALING & BREEDING",
+          "Feed wheat to heal it and beetroot to breed tamed bison."
+        ],
+        [
+          "SADDLE REMOVAL",
+          "Use shears to take the saddle off."
+        ],
+        [
+          "WHERE TO FIND IT",
+          "Wild on the borders of jungle biomes. Mostly peaceful, but it may attack."
+        ]
+      ],
+      "foot": "Version 1.0 has limited sound and animation."
+    }
+  },
+  "media": [
+    {
+      "label": "MOB RENDER",
+      "src": "media/images/bison/ib3.webp"
+    },
+    {
+      "label": "RIDING",
+      "src": "media/images/bison/ib6.webp"
+    },
+    {
+      "label": "SPAWN BIOME",
+      "src": "media/images/bison/ib2.webp"
+    },
+    {
+      "label": "IN-GAME",
+      "src": "media/images/bison/ib5.webp"
+    }
+  ],
+  "recordings": [
+    {
+      "label": "RECORDING 1",
+      "src": "media/video/bison/ib1.webm"
+    }
+  ]
+}

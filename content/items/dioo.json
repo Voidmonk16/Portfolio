@@ -1,0 +1,139 @@
+{
+  "title": "DIOO",
+  "subtitle": "First ever game, built in under 9 hours",
+  "status": "LIVE",
+  "fields": [
+    [
+      "CLIENT",
+      "OWN PROJECT"
+    ],
+    [
+      "PLATFORM",
+      "ITCH.IO"
+    ],
+    [
+      "ENGINE",
+      "UNITY // C#"
+    ],
+    [
+      "BUILD TIME",
+      "UNDER 9 HOURS"
+    ],
+    [
+      "BUILT",
+      "EARLY 2025"
+    ],
+    [
+      "ART",
+      "BY A FRIEND"
+    ],
+    [
+      "ORIGIN",
+      "WHERE I DECIDED TO BUILD SOFTWARE"
+    ]
+  ],
+  "description": "My first ever game, built with no prior Unity experience while a friend worked out how to draw on a computer. It is rough and simple, but it works, and it is where my journey as a software builder started.",
+  "versions": [
+    {
+      "v": "VERSION 1.0",
+      "note": "Shipped as is.",
+      "status": "LIVE"
+    }
+  ],
+  "index": [
+    {
+      "h": "DIOO",
+      "i": [
+        {
+          "t": "OVERVIEW",
+          "p": "overview"
+        },
+        {
+          "t": "THE STORY",
+          "p": "story"
+        },
+        {
+          "t": "THE JOURNEY",
+          "p": "journey"
+        }
+      ]
+    },
+    {
+      "h": "MEDIA",
+      "i": [
+        {
+          "t": "SCREENSHOTS",
+          "p": "media",
+          "k": "media"
+        }
+      ]
+    },
+    {
+      "h": "LINKS",
+      "i": [
+        {
+          "t": "ITCH.IO",
+          "p": "link",
+          "href": "https://vymoir.itch.io/dioo"
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "story": {
+      "kind": "prose",
+      "paras": [
+        "I always wanted to be a game developer, but I could not afford a college with a game development course. I had left my night-shift job, and the job had at least left me with a laptop good enough to run Unity. I had tried Unity on an old laptop before and failed.",
+        "I was eager to build something I actually wanted to build. I watched YouTube videos, and ChatGPT existed, though it was nowhere near as capable as it is today. Then, on a random day, I started.",
+        "A friend helped with the art while he figured out how to draw on a computer. I figured out how Unity works, how to code basic features and how to add music. Neither of us had classes, experience or even the basics.",
+        "The goal was simple: before we went to sleep, it would work. Nine hours later it did.",
+        "> I coded it, merged it all together, and it was ugly. It was functional.",
+        "Dioo is not really a product. It is a reminder of the day my journey started."
+      ]
+    },
+    "journey": {
+      "kind": "steps",
+      "items": [
+        [
+          "01 // EARLY 2025 // DIOO",
+          "My first game. I knew nothing about Unity and finished it anyway. Many attempts, delays and failures followed as I learned."
+        ],
+        [
+          "02 // OCT 2025 // CIPHER COMPASS",
+          "My first fully functioning software. I learned Flutter while building it. It launched publicly on Google Play on Apr 1, 2026."
+        ],
+        [
+          "03 // JAN 2026 // INDIAN BISON MOUNT",
+          "My first Minecraft mod, built in about a week."
+        ],
+        [
+          "04 // JUL 2026 // BMS GUARDIAN AND CHESS OF CHAOS",
+          "A security prototype and a full Android game."
+        ]
+      ],
+      "foot": "Everything here was built the same way as Dioo. I did not know each stack when I started, but I learned it while building something that worked."
+    }
+  },
+  "media": [
+    {
+      "label": "Screenshot 1",
+      "src": "media/images/dioo/d1.webp"
+    },
+    {
+      "label": "Screenshot 2",
+      "src": "media/images/dioo/d2.webp"
+    },
+     {
+      "label": "Screenshot 3",
+      "src": "media/images/dioo/d3.webp"
+    },
+    {
+      "label": "Screenshot 4",
+      "src": "media/images/dioo/d4.webp"
+    },
+    {
+      "label": "Screenshot 5",
+      "src": "media/images/dioo/d5.webp"
+    }
+  ]
+}

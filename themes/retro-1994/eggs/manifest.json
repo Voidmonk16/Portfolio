@@ -1,0 +1,9 @@
+{
+  "eggs": [
+    {
+      "id": "voom",
+      "name": "VooM",
+      "how": "Double-click VooM in Program Manager (Games group) or on the desktop, or type voom in the MS-DOS Prompt."
+    }
+  ]
+}

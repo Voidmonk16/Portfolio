@@ -1,0 +1,7 @@
+#loadingScreen.work.active .loading-bar{animation:barLoad var(--bar-dur,9s) 1.05s cubic-bezier(.08,.74,.12,1) forwards}
+.briefing{margin-top:28px;display:grid;gap:12px;min-height:150px}
+.briefing p{margin:0;font-family:Rajdhani,sans-serif;font-size:clamp(15px,2.2vw,20px);letter-spacing:.06em;color:var(--fg);opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease}
+.briefing p.show{opacity:1;transform:none}
+.briefing-skip{margin-top:20px;background:none;border:0;color:var(--muted);font:10px 'Share Tech Mono',monospace;letter-spacing:.22em;cursor:pointer;padding:12px 0}
+.briefing-skip:hover,.briefing-skip:focus-visible{color:var(--fg)}
+@media(prefers-reduced-motion:reduce){.briefing p{transition:none}}
