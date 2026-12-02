@@ -7,8 +7,8 @@
       "items": [
         {
           "name": "dossier",
-          "meta": "PLACEHOLDER",
-          "desc": "Real content comes later.",
+          "meta": "PROFILE",
+          "desc": "I build ideas into reality.",
           "page": false
         }
       ]
@@ -87,8 +87,8 @@
       "items": [
         {
           "name": "email",
-          "meta": "PLACEHOLDER",
-          "desc": "Real content comes later.",
+          "meta": "vymoirstudio@gmail.com",
+          "desc": "Email for work inquiries and collaborations.",
           "page": false
         }
       ]

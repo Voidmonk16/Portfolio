@@ -64,12 +64,14 @@ const light=document.getElementById("light");
 
 dark.onclick=()=>{
   document.body.classList.remove("light");
+  document.querySelector('meta[name="theme-color"]').content="#080b0c";
   dark.classList.add("active");
   light.classList.remove("active");
 };
 
 light.onclick=()=>{
   document.body.classList.add("light");
+  document.querySelector('meta[name="theme-color"]').content="#eef2f5";
   light.classList.add("active");
   dark.classList.remove("active");
 };

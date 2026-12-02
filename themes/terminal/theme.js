@@ -131,7 +131,11 @@ export async function mount(root,{mode='free'}={}){
 
   function setTheme(light,x,y){
     const b=document.body;if(b.classList.contains('light')===light)return;
-    if(!document.startViewTransition||reduce){b.classList.toggle('light',light);return}
+    if(!document.startViewTransition||reduce){
+      b.classList.toggle('light',light);
+      document.querySelector('meta[name="theme-color"]').content=light?'#eef2f5':'#080b0c';
+      return;
+    }
     const fx=R.querySelector('.tm-hexfx'),svg=fx.querySelector('svg');
     const W=innerWidth,H=innerHeight,size=Math.max(22,Math.min(42,W/36)),dx=size*1.72,dy=size*1.49;
     const maxD=Math.max(Math.hypot(x,y),Math.hypot(W-x,y),Math.hypot(x,H-y),Math.hypot(W-x,H-y));
@@ -143,7 +147,11 @@ export async function mount(root,{mode='free'}={}){
       return 'M'+ang.map(a=>(cx+rr*Math.cos(a)).toFixed(1)+' '+(cy+rr*Math.sin(a)).toFixed(1)).join('L')+'Z'}).join('');
     const frames=Array.from({length:K+1},(_,k)=>({clipPath:`path("${hexPath(k/K)}")`}));
     svg.innerHTML=cells.map(({cx,cy,n})=>`<polygon class="tm-hexcell" points="${ang.map(a=>(cx+size*Math.cos(a)).toFixed(1)+','+(cy+size*Math.sin(a)).toFixed(1)).join(' ')}" style="--tm-hdel:${Math.round(n*.5*D)}ms;--tm-hd:${Math.round(.5*D)}ms;--tm-ho:${(.25+.7*(1-n)).toFixed(2)}"/>`).join('');
-    const vt=document.startViewTransition(()=>{b.classList.toggle('light',light);fx.classList.add('tm-on')});
+    const vt=document.startViewTransition(()=>{
+      b.classList.toggle('light',light);
+      document.querySelector('meta[name="theme-color"]').content=light?'#eef2f5':'#080b0c';
+      fx.classList.add('tm-on');
+    });
     vt.ready.then(()=>document.documentElement.animate(frames,{duration:D,easing:'linear',pseudoElement:'::view-transition-new(root)'})).catch(()=>{});
     vt.finished.finally(()=>{fx.classList.remove('tm-on');svg.innerHTML=''});
   }

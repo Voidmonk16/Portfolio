@@ -10,7 +10,7 @@
     "caption": "lower",
     "highlight": "cursor"
   },
-  "end": "Thanks for visiting my portfolio. I built it to let the work speak for itself. The Guided Tour button is here whenever you'd like to see it again.",
+  "end": "Thanks for visiting my portfolio. The Guided Tour button is here if you'd like to see it again.",
   "macros": {
     "closeAll": [
       {
@@ -414,26 +414,6 @@
       ]
     },
     {
-      "id": "contact",
-      "title": "Contact",
-      "steps": [
-        {
-          "theme": "terminal",
-          "do": [
-            {
-              "macro": "closeAll"
-            },
-            {
-              "click": ".tm-folder[data-k='nf-contact']"
-            }
-          ],
-          "say": "Contact details and my resume are being finalised. Check back soon."
-        }
-      ],
-      "off": true,
-      "note": "OFF until the contact page and resume are finished. Remove \"off\" to bring it back (it sits between Projects and Medieval)."
-    },
-    {
       "id": "medieval",
       "title": "Medieval",
       "steps": [
@@ -520,8 +500,39 @@
       "steps": [
         {
           "theme": "ai-chat",
-          "say": "This is the AI Chat. It isn't a live AI. It's a chat I wrote to answer questions about my work, so you can ask whatever the tour didn't cover.",
-          "dwell": 8000
+          "say": "This is the AI Chat. It isn't a live AI, it's a chat I wrote to answer questions about my work. Ask it anything the tour didn't cover, anytime. Before you go, here's how to reach me.",
+          "dwell": 9000
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "steps": [
+        {
+          "theme": "terminal",
+          "do": [
+            {
+              "macro": "closeAll"
+            },
+            {
+              "click": ".tm-folder[data-k='nf-contact']"
+            },
+            {
+              "waitFor": ".tm-ct .tm-ct-pan",
+              "timeout": 6000
+            },
+            {
+              "ring": ".tm-ct-copy",
+              "pause": 600
+            },
+            {
+              "ring": ".tm-ct-bar",
+              "pause": 600
+            }
+          ],
+          "say": "My email and resume are right here. I'd love to hear from you.",
+          "dwell": 3500
         }
       ]
     }
